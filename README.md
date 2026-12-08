@@ -2,9 +2,9 @@
 
 Open `showcase.html` directly in a browser. No build step, package manager, or server is required.
 
-- `buttons/button-library.css`: the 48 reusable button designs, shared foundation, states and optional motion.
+- `buttons/button-library.css`: the 130 reusable button designs, shared foundation, states and optional motion.
 - `global-variables.css`: shared typography and theme tokens.
-- `showcase.html`: gallery, customization, filters, favorites, live preview and HTML/CSS/JS export. Showcase-only CSS and JavaScript are embedded to keep the project compact.
+- `showcase.html`: gallery, customization, filters, favorites, live preview, pagination and HTML/CSS/JS export. Showcase-only CSS and JavaScript are embedded to keep the project compact.
 
 Use the two stylesheets in your own project or copy a standalone design from the showcase. Split, toggle and simulated progress controls also require the optional JavaScript export. The progress demo is not a real installer.
 

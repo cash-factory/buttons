@@ -7,10 +7,12 @@
 /* Controls remain easy to operate on touch screens. */
 .card-bottom button,.star{min-height:44px}.sidebar nav button{min-height:44px}.stage .bs-button:focus-visible{z-index:2}.stage:focus-within{z-index:3}.card:focus-within{position:relative;z-index:3}
 
+
+.pagination{display:flex;justify-content:center;align-items:center;gap:16px;margin:24px 0;color:#59645b}.pagination[hidden]{display:none}.pagination button:disabled{opacity:.45;cursor:not-allowed}.stage .bs-button{max-width:100%}.sidebar{max-height:calc(100vh - 40px);overflow:auto;padding:2px 5px 2px 2px}@media(max-width:740px){.sidebar{max-height:none;overflow:visible}}
 </style>
-</head><body><header class="top"><a class="brand" href="showcase.html"><span class="mark">S</span><span>Studio<span class="muted"> / System</span></span></a><nav><a href="#library">Browse designs</a></nav></header><main class="shell"><section class="hero"><div><p class="eyebrow">COMPONENTS / 01</p><h1>Buttons with<br>character.</h1><p>Distinct visual styles. One reusable foundation. Customize a design, choose its interaction, and take the code.</p></div><div class="hero-sample"><span>THE ACTION LIBRARY</span><button class="bs-button bs-splitpill" type="button"><span class="bs-content">Make it yours</span><span class="bs-icon bs-disc" aria-hidden="true">↗</span></button><span>VISUAL FIRST · MOTION OPTIONAL</span></div></section><div class="workspace"><aside class="sidebar"><p class="eyebrow">COLLECTION</p><nav id="families" aria-label="Design families"></nav><hr><p class="eyebrow">PREVIEW</p><label>Surface<select id="surface"><option value="light">Light</option><option value="dark">Dark</option><option value="brand">Brand</option></select></label><label>Accent<select id="palette"><option value="forest">Forest</option><option value="blue">Cobalt</option><option value="red">Vermilion</option><option value="ink">Graphite</option></select></label><label>Size<select id="size"><option value="14">Medium</option><option value="12">Compact</option><option value="16">Large</option></select></label><p class="hint">Accent applies to token-driven styles; signature materials retain their palette.</p></aside><section class="library" id="library"><div class="toolbar"><div><h2 id="heading">All designs</h2><p id="count" role="status"></p></div><label class="search"><span class="sr">Search designs</span><input id="search" type="search" placeholder="Find a design…"></label><button id="favorites" class="control" type="button" aria-pressed="false">☆ Saved</button></div><div class="grid" id="cards"></div><p id="empty" hidden>No matches. Try a different search or collection.</p></section></div></main><footer class="footer">Studio System <span>48 original designs · Framework-free</span></footer><dialog id="inspector"><form method="dialog" class="dialog-head"><div><p class="eyebrow">COMPONENT INSPECTOR</p><h2 id="detail-name"></h2></div><button class="control" aria-label="Close">×</button></form><div id="detail-preview" class="stage"></div><div class="inspector-options"><label>Label<input id="label" maxlength="80"></label><label>Motion<select id="motion"><option value="none">None</option><option value="lift">Lift</option><option value="press">Press</option><option value="glow">Halo</option><option value="sweep">Sweep</option><option value="icon">Icon shift</option><option value="fade">Fade</option></select></label><label>State<select id="state"><option value="idle">Default</option><option value="disabled">Disabled</option><option value="loading">Loading</option><option value="success">Success</option><option value="error">Error</option></select></label></div><p id="detail-desc" class="hint"></p><div class="export"><button type="button" class="control" data-copy="html">Copy HTML</button><button type="button" class="control" data-copy="css">Copy CSS</button><button type="button" class="control" data-copy="js">Copy JS</button><button type="button" class="primary" data-copy="all">Copy standalone</button></div><pre id="code" tabindex="0"></pre></dialog><div id="toast" role="status" aria-live="polite"></div>
+</head><body><header class="top"><a class="brand" href="showcase.html"><span class="mark">S</span><span>Studio<span class="muted"> / System</span></span></a><nav><a href="#library">Browse designs</a></nav></header><main class="shell"><section class="hero"><div><p class="eyebrow">COMPONENTS / 01</p><h1>Buttons with<br>character.</h1><p>Distinct visual styles. One reusable foundation. Customize a design, choose its interaction, and take the code.</p></div><div class="hero-sample"><span>THE ACTION LIBRARY</span><button class="bs-button bs-splitpill" type="button"><span class="bs-content">Make it yours</span><span class="bs-icon bs-disc" aria-hidden="true">↗</span></button><span>VISUAL FIRST · MOTION OPTIONAL</span></div></section><div class="workspace"><aside class="sidebar"><p class="eyebrow">COLLECTION</p><nav id="families" aria-label="Design families"></nav><hr><p class="eyebrow">PREVIEW</p><label>Surface<select id="surface"><option value="light">Light</option><option value="dark">Dark</option><option value="brand">Brand</option></select></label><label>Accent<select id="palette"><option value="forest">Forest</option><option value="blue">Cobalt</option><option value="red">Vermilion</option><option value="ink">Graphite</option></select></label><label>Size<select id="size"><option value="14">Medium</option><option value="12">Compact</option><option value="16">Large</option></select></label><p class="hint">Accent applies to token-driven styles; signature materials retain their palette.</p></aside><section class="library" id="library"><div class="toolbar"><div><h2 id="heading">All designs</h2><p id="count" role="status"></p></div><label class="search"><span class="sr">Search designs</span><input id="search" type="search" placeholder="Find a design…"></label><button id="favorites" class="control" type="button" aria-pressed="false">☆ Saved</button></div><div class="grid" id="cards"></div><nav id="pagination" class="pagination" aria-label="Catalog pages" hidden><button type="button" class="control" id="prev-page">Previous</button><span id="page-label" role="status"></span><button type="button" class="control" id="next-page">Next</button></nav><p id="empty" hidden>No matches. Try a different search or collection.</p></section></div></main><footer class="footer">Studio System <span>130 original designs · Framework-free</span></footer><dialog id="inspector"><form method="dialog" class="dialog-head"><div><p class="eyebrow">COMPONENT INSPECTOR</p><h2 id="detail-name"></h2></div><button class="control" aria-label="Close">×</button></form><div id="detail-preview" class="stage"></div><div class="inspector-options"><label>Label<input id="label" maxlength="80"></label><label>Motion<select id="motion"><option value="none">None</option><option value="lift">Lift</option><option value="press">Press</option><option value="glow">Halo</option><option value="sweep">Sweep</option><option value="icon">Icon shift</option><option value="fade">Fade</option></select></label><label>State<select id="state"><option value="idle">Default</option><option value="disabled">Disabled</option><option value="loading">Loading</option><option value="success">Success</option><option value="error">Error</option></select></label></div><p id="detail-desc" class="hint"></p><div class="export"><button type="button" class="control" data-copy="html">Copy HTML</button><button type="button" class="control" data-copy="css">Copy CSS</button><button type="button" class="control" data-copy="js">Copy JS</button><button type="button" class="primary" data-copy="all">Copy standalone</button></div><pre id="code" tabindex="0"></pre></dialog><div id="toast" role="status" aria-live="polite"></div>
 <script>
-/* Catalog metadata and offline-safe CSS export snapshot. Keep the snapshot aligned with button-library.css. */
+/* Catalog metadata and offline-safe export snapshot */
 const STUDIO_CATALOG=[
   {
     "id": "solid",
@@ -539,17 +541,1024 @@ const STUDIO_CATALOG=[
     "icon": "arrow",
     "css": "background:#203a37;color:#fff;border-color:#203a37;border-radius:.75em;justify-content:space-between;text-align:left;gap:1.2em;",
     "kind": "detail"
+  },
+  {
+    "id": "inset-label",
+    "name": "Inset label",
+    "family": "Product",
+    "role": "secondary",
+    "label": "Save changes",
+    "description": "Field-like caption and compact action.",
+    "icon": "check",
+    "kind": "eyebrow",
+    "meta": "FORM ACTION",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);border-radius:.4em;text-align:left;padding:.5em 1em;justify-content:space-between;"
+  },
+  {
+    "id": "avatar-invite",
+    "name": "Invite badge",
+    "family": "Product",
+    "role": "secondary",
+    "label": "Invite teammate",
+    "description": "Avatar-shaped leading icon.",
+    "icon": "user",
+    "kind": "lead-disc",
+    "meta": "",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);border-radius:999px;padding:.3em .9em .3em .35em;"
+  },
+  {
+    "id": "inline-check",
+    "name": "Selection bar",
+    "family": "Product",
+    "role": "secondary",
+    "label": "Use this template",
+    "description": "Square check-led selection control.",
+    "icon": "check",
+    "kind": "toggle-lead",
+    "meta": "",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);border-radius:.35em;justify-content:flex-start;min-width:12em;text-align:left;"
+  },
+  {
+    "id": "mini-label",
+    "name": "Small action label",
+    "family": "Product",
+    "role": "secondary",
+    "label": "Edit profile",
+    "description": "Open center framed only at its ends.",
+    "icon": "edit",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:transparent;color:var(--b-ink);border:1px solid var(--b-line);border-width:0 1px;border-radius:0;padding:.5em .85em;font-size:.9em;"
+  },
+  {
+    "id": "tag-end",
+    "name": "Action with tag",
+    "family": "Product",
+    "role": "secondary",
+    "label": "Manage access",
+    "description": "Embedded role tag.",
+    "icon": "arrow",
+    "kind": "tag",
+    "meta": "Admin",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);border-radius:.6em;gap:.5em;"
+  },
+  {
+    "id": "panel-label",
+    "name": "Section action",
+    "family": "Product",
+    "role": "secondary",
+    "label": "Open settings",
+    "description": "Header-like tab with bottom accent.",
+    "icon": "settings",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:var(--b-tint);color:var(--b-deep);border:1px solid var(--b-line);border:0;border-bottom:2px solid var(--b-accent);border-radius:.5em .5em 0 0;justify-content:flex-start;"
+  },
+  {
+    "id": "dashed-add",
+    "name": "Dashed add",
+    "family": "Product",
+    "role": "secondary",
+    "label": "Add item",
+    "description": "Empty-slot affordance.",
+    "icon": "plus",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:transparent;color:var(--b-ink);border:1px solid var(--b-line);border:1px dashed var(--b-line);border-radius:.6em;min-width:11em;"
+  },
+  {
+    "id": "dot-switch",
+    "name": "Dot selector",
+    "family": "Product",
+    "role": "secondary",
+    "label": "Enable access",
+    "description": "Selectable indicator in a generous capsule.",
+    "icon": "dot",
+    "kind": "toggle-lead",
+    "meta": "",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);border-radius:999px;padding:.65em 1.2em;"
+  },
+  {
+    "id": "book-spine",
+    "name": "Book spine",
+    "family": "Editorial",
+    "role": "secondary",
+    "label": "Explore stories",
+    "description": "Book-like vertical spine and aged stock.",
+    "icon": "arrow",
+    "kind": "eyebrow",
+    "meta": "THE JOURNAL",
+    "css": "background:#f3ebdd;color:#423526;border:1px solid #c7b79c;border-left:7px solid #72503a;border-radius:0 .15em .15em 0;text-align:left;justify-content:space-between;padding:.65em 1em;"
+  },
+  {
+    "id": "folio",
+    "name": "Folio number",
+    "family": "Editorial",
+    "role": "secondary",
+    "label": "View collection",
+    "description": "Oversized folio numeral and serif type.",
+    "icon": "arrow",
+    "kind": "number",
+    "meta": "03",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);border:0;border-block:1px solid var(--b-line);border-radius:0;font-family:Georgia,serif;text-align:left;justify-content:flex-start;"
+  },
+  {
+    "id": "thin-rule",
+    "name": "Margin note",
+    "family": "Editorial",
+    "role": "secondary",
+    "label": "Read the essay",
+    "description": "Italic serif action between hairlines.",
+    "icon": "",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:transparent;color:var(--b-ink);border:1px solid var(--b-line);border:0;border-block:1px solid currentColor;border-radius:0;font-family:Georgia,serif;font-style:italic;font-weight:400;padding:.65em 1.5em;"
+  },
+  {
+    "id": "deck",
+    "name": "Editorial deck",
+    "family": "Editorial",
+    "role": "secondary",
+    "label": "View article",
+    "description": "Two-line editorial action bounded by a rule.",
+    "icon": "arrow",
+    "kind": "detail",
+    "meta": "Design · 6 min read",
+    "css": "background:transparent;color:var(--b-ink);border:1px solid var(--b-line);border:0;border-bottom:1px solid var(--b-line);border-radius:0;justify-content:space-between;text-align:left;padding-inline:.25em;"
+  },
+  {
+    "id": "monogram",
+    "name": "Monogram plate",
+    "family": "Editorial",
+    "role": "secondary",
+    "label": "Explore the brand",
+    "description": "Framed lettermark and refined typography.",
+    "icon": "",
+    "kind": "monogram",
+    "meta": "S",
+    "css": "background:#e6e1d9;color:#373228;border:1px solid #beb3a3;border-radius:0;gap:.8em;font-family:Georgia,serif;font-weight:400;"
+  },
+  {
+    "id": "folio-corner",
+    "name": "Folded folio",
+    "family": "Editorial",
+    "role": "secondary",
+    "label": "View project",
+    "description": "Folded corner on a document-like surface.",
+    "icon": "arrow",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:#f8f1e4;color:#493b2c;border:1px solid #cdbb9e;background:linear-gradient(225deg,#d3c3a8 0 12px,transparent 12px),#f8f1e4;border-radius:0;padding-inline:1.4em;"
+  },
+  {
+    "id": "press-mark",
+    "name": "Print mark",
+    "family": "Editorial",
+    "role": "secondary",
+    "label": "Request catalogue",
+    "description": "Registration marks and quiet uppercase type.",
+    "icon": "",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:#f8f6ee;color:#403a30;border:1px solid #beb7a7;background:radial-gradient(circle at 5px 5px,#5b5649 1px,transparent 2px),radial-gradient(circle at calc(100% - 5px) calc(100% - 5px),#5b5649 1px,transparent 2px),#f8f6ee;border-radius:0;text-transform:uppercase;letter-spacing:.07em;font-size:.86em;"
+  },
+  {
+    "id": "bookend",
+    "name": "Bookend action",
+    "family": "Editorial",
+    "role": "secondary",
+    "label": "Meet the team",
+    "description": "Asymmetric vertical bookends.",
+    "icon": "arrow",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:transparent;color:var(--b-ink);border:1px solid var(--b-line);border:0;border-left:5px solid var(--b-accent);border-right:1px solid var(--b-line);border-radius:0;padding-inline:1.25em;"
+  },
+  {
+    "id": "halfmoon",
+    "name": "Half moon",
+    "family": "Signature",
+    "role": "secondary",
+    "label": "Begin your journey",
+    "description": "One square end and one rounded end.",
+    "icon": "arrow",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:var(--b-accent);color:var(--b-on);border:1px solid var(--b-accent);border-radius:0 999px 999px 0;padding-inline:1em 1.5em;"
+  },
+  {
+    "id": "dual-end",
+    "name": "Twin endcaps",
+    "family": "Signature",
+    "role": "secondary",
+    "label": "Open studio",
+    "description": "Outlined endcaps with an open center.",
+    "icon": "arrow",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:transparent;color:var(--b-ink);border:1px solid var(--b-line);background:linear-gradient(90deg,var(--b-tint) 0 8px,transparent 8px calc(100% - 8px),var(--b-tint) calc(100% - 8px));border-radius:.9em;padding-inline:1.5em;"
+  },
+  {
+    "id": "diagonal-panel",
+    "name": "Diagonal panel",
+    "family": "Signature",
+    "role": "secondary",
+    "label": "Discover more",
+    "description": "Angled division separates the icon zone.",
+    "icon": "arrow",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:#253d36;color:#fff;border:1px solid #253d36;background:linear-gradient(110deg,#253d36 0 77%,#45665a 77%);border-radius:.25em;gap:1.5em;padding-inline:1em .75em;"
+  },
+  {
+    "id": "orbit-ring",
+    "name": "Orbit ring",
+    "family": "Signature",
+    "role": "secondary",
+    "label": "Explore",
+    "description": "Double-ring control with external label.",
+    "icon": "arrow",
+    "kind": "orbit",
+    "meta": "",
+    "css": "background:transparent;color:var(--b-ink);border:1px solid var(--b-line);border:0;border-radius:0;flex-direction:column;padding:.4em;gap:.65em;font-size:.9em;"
+  },
+  {
+    "id": "dual-label",
+    "name": "Dual label",
+    "family": "Signature",
+    "role": "secondary",
+    "label": "Start building",
+    "description": "Two adjacent contrasting label regions.",
+    "icon": "arrow",
+    "kind": "flag",
+    "meta": "START",
+    "css": "background:#202a24;color:#f4f6ef;border:1px solid #202a24;border-radius:.25em;padding:0;gap:.8em;"
+  },
+  {
+    "id": "bridge",
+    "name": "Bridge",
+    "family": "Signature",
+    "role": "secondary",
+    "label": "Connect now",
+    "description": "Inset center between slim connectors.",
+    "icon": "plug",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);background:linear-gradient(90deg,transparent 0 6px,var(--b-paper) 6px calc(100% - 6px),transparent calc(100% - 6px));border:0;border-inline:2px solid var(--b-line);border-radius:.25em;padding-inline:1.3em;"
+  },
+  {
+    "id": "cutaway",
+    "name": "Cutaway frame",
+    "family": "Signature",
+    "role": "secondary",
+    "label": "Discover collection",
+    "description": "Chamfered silhouette without clipped focus.",
+    "icon": "arrow",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:#303d34;color:#fff;border:1px solid #303d34;background:linear-gradient(135deg,transparent 7px,#303d34 7px) top left,linear-gradient(315deg,transparent 7px,#303d34 7px) bottom right;background-size:51% 100%;background-repeat:no-repeat;border:0;border-radius:0;padding-inline:1.5em;"
+  },
+  {
+    "id": "crown",
+    "name": "Crown tab",
+    "family": "Signature",
+    "role": "secondary",
+    "label": "Become a member",
+    "description": "Central gold accent on a dark plate.",
+    "icon": "star",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:#252b26;color:#f8ecd0;border:1px solid #55523f;background:linear-gradient(90deg,transparent 25%,#b69b64 25% 75%,transparent 75%) top/100% 3px no-repeat,#252b26;border-radius:.3em;padding-top:1em;"
+  },
+  {
+    "id": "arc-label",
+    "name": "Arc label",
+    "family": "Signature",
+    "role": "secondary",
+    "label": "See the collection",
+    "description": "Arched upper profile with straight base.",
+    "icon": "arrow",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:#e3e9d8;color:#344228;border:1px solid #a6b394;border-radius:50% 50% .2em .2em / 65% 65% .2em .2em;padding:.95em 1.5em .65em;"
+  },
+  {
+    "id": "cutline",
+    "name": "Cutline",
+    "family": "Signature",
+    "role": "secondary",
+    "label": "Explore projects",
+    "description": "Fine diagonal incision in a monochrome face.",
+    "icon": "arrow",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:#f8f7f3;color:#262d28;border:1px solid #b7bdb3;background:linear-gradient(117deg,#f8f7f3 0 85%,#a2a69b 85% 86%,#e1e3dd 86%);border-radius:0;padding-right:1.4em;"
+  },
+  {
+    "id": "rocker",
+    "name": "Rocker switch",
+    "family": "Tactile",
+    "role": "secondary",
+    "label": "Power on",
+    "description": "Wide rocker face with two-tone division.",
+    "icon": "power",
+    "kind": "toggle-lead",
+    "meta": "",
+    "css": "background:#e2e5df;color:#30392f;border:1px solid #9ea79a;background:linear-gradient(90deg,#e2e5df 0 49%,#c9cec5 50% 51%,#f4f5f0 52%);border-radius:.7em;box-shadow:0 2px 0 #a3ada0,inset 0 1px #fff;"
+  },
+  {
+    "id": "knob",
+    "name": "Dial control",
+    "family": "Tactile",
+    "role": "secondary",
+    "label": "Adjust",
+    "description": "Concentric machined rings.",
+    "icon": "settings",
+    "kind": "icon",
+    "meta": "",
+    "css": "background:#e4e8e4;color:#35423a;border:1px solid #7c8a80;background:radial-gradient(circle,#e4e8e4 0 42%,#bec7bf 43% 48%,#f1f2ed 49% 70%,#a3afa6 71%);border-radius:50%;width:3.55em;height:3.55em;padding:1.1em;"
+  },
+  {
+    "id": "switchguard",
+    "name": "Guarded switch",
+    "family": "Tactile",
+    "role": "secondary",
+    "label": "Activate device",
+    "description": "Industrial action with amber guard.",
+    "icon": "power",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:#282c2d;color:#f6eccb;border:1px solid #b79349;border-width:3px;border-radius:.25em;box-shadow:inset 0 2px 4px #131717;padding:.65em 1em;"
+  },
+  {
+    "id": "piano",
+    "name": "Piano key",
+    "family": "Tactile",
+    "role": "secondary",
+    "label": "Play audio",
+    "description": "Tall key with a dark base edge.",
+    "icon": "play",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:#fff;color:#313c35;border:1px solid #a0aaa2;background:linear-gradient(#fff 0 85%,#c8ccc8 85%);border-radius:.15em .15em .5em .5em;flex-direction:column-reverse;min-height:5.2em;padding:.6em 1.2em 1.1em;box-shadow:0 2px 0 #959e97;"
+  },
+  {
+    "id": "rubber",
+    "name": "Rubber grip",
+    "family": "Tactile",
+    "role": "secondary",
+    "label": "Hold to talk",
+    "description": "Dark surface with ribbed grips.",
+    "icon": "mic",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:#303638;color:#f4f7f7;border:1px solid #515d60;background:repeating-linear-gradient(0deg,#ffffff12 0 1px,transparent 1px 4px) left/9px 100% no-repeat,repeating-linear-gradient(0deg,#ffffff12 0 1px,transparent 1px 4px) right/9px 100% no-repeat,#303638;border-radius:.65em;padding-inline:1.45em;"
+  },
+  {
+    "id": "riveted",
+    "name": "Riveted plate",
+    "family": "Tactile",
+    "role": "secondary",
+    "label": "Open panel",
+    "description": "Four inset fastener marks.",
+    "icon": "arrow",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:#e4e9e7;color:#2d3c39;border:1px solid #a6b1ae;background:radial-gradient(circle at 5px 5px,#8e9a9b 1.3px,transparent 2px),radial-gradient(circle at calc(100% - 5px) 5px,#8e9a9b 1.3px,transparent 2px),radial-gradient(circle at 5px calc(100% - 5px),#8e9a9b 1.3px,transparent 2px),radial-gradient(circle at calc(100% - 5px) calc(100% - 5px),#8e9a9b 1.3px,transparent 2px),#e4e9e7;border-radius:.2em;padding-inline:1.5em;"
+  },
+  {
+    "id": "stepped",
+    "name": "Stepped base",
+    "family": "Tactile",
+    "role": "secondary",
+    "label": "Deploy build",
+    "description": "Sculptural stair-step base.",
+    "icon": "arrow",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:#c9d5e3;color:#263b51;border:1px solid #8196af;border-radius:.15em;box-shadow:0 3px 0 #a8b8cd,0 5px 0 #7a90aa;margin-bottom:5px;"
+  },
+  {
+    "id": "latch",
+    "name": "Latch handle",
+    "family": "Tactile",
+    "role": "secondary",
+    "label": "Release lock",
+    "description": "Recessed grip zone.",
+    "icon": "unlock",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:#394849;color:#eef5f2;border:1px solid #778984;background:linear-gradient(0deg,#1c2628 0 16%,#394849 16% 84%,#60706d 84%);border-radius:.3em;box-shadow:inset 0 1px 0 #85938e;padding:.85em 1.3em;"
+  },
+  {
+    "id": "carbon-fiber",
+    "name": "Carbon weave",
+    "family": "Material",
+    "role": "secondary",
+    "label": "Launch platform",
+    "description": "Quiet technical weave texture.",
+    "icon": "arrow",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:#343a3c;color:#f0f4f1;border:1px solid #5b6669;background:repeating-linear-gradient(45deg,#343a3c 0 2px,#293033 2px 4px);border-radius:.4em;"
+  },
+  {
+    "id": "linen",
+    "name": "Linen",
+    "family": "Material",
+    "role": "secondary",
+    "label": "Discover craft",
+    "description": "Crossed textile grain.",
+    "icon": "arrow",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:#f3eee3;color:#443c2f;border:1px solid #c6bca8;background:repeating-linear-gradient(0deg,#8b7f6d12 0 1px,transparent 1px 4px),repeating-linear-gradient(90deg,#8b7f6d12 0 1px,transparent 1px 4px),#f3eee3;border-radius:.2em;font-family:Georgia,serif;"
+  },
+  {
+    "id": "stone",
+    "name": "Stone cut",
+    "family": "Material",
+    "role": "secondary",
+    "label": "View materials",
+    "description": "Layered stone bands and heavy lower edge.",
+    "icon": "arrow",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:#e3ded0;color:#3c382d;border:1px solid #b9b1a0;background:linear-gradient(174deg,#ded9ca 0 29%,#eae5d9 29% 52%,#d5d0c1 52% 53%,#e3ded0 53%);border-bottom:4px solid #aaa290;border-radius:.2em;"
+  },
+  {
+    "id": "translucent",
+    "name": "Clear polymer",
+    "family": "Material",
+    "role": "secondary",
+    "label": "Open preview",
+    "description": "Translucent panel and crisp edge.",
+    "icon": "eye",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:transparent;color:var(--b-ink);border:1px solid var(--b-line);background:rgba(255,255,255,.23);border-radius:.85em;box-shadow:inset 0 1px #ffffff66,0 2px 6px #00000012;backdrop-filter:blur(8px);"
+  },
+  {
+    "id": "cork",
+    "name": "Cork stock",
+    "family": "Material",
+    "role": "secondary",
+    "label": "Browse workshop",
+    "description": "Warm stippled grain.",
+    "icon": "arrow",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:#e6d4b9;color:#443320;border:1px solid #bba78a;background:radial-gradient(#977a5d40 .6px,transparent 1px) 0 0/5px 5px,#e6d4b9;border-radius:.15em;font-weight:600;"
+  },
+  {
+    "id": "glazed",
+    "name": "Porcelain rim",
+    "family": "Material",
+    "role": "secondary",
+    "label": "View products",
+    "description": "Glazed center with double rim.",
+    "icon": "arrow",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:#e9f2f7;color:#264352;border:1px solid #b3cad8;border-width:2px;border-radius:999px;box-shadow:inset 0 0 0 2px #f9fcff;padding-inline:1.4em;"
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian edge",
+    "family": "Material",
+    "role": "secondary",
+    "label": "Open private view",
+    "description": "Matte center and faceted mineral edge.",
+    "icon": "lock",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:#242a2a;color:#eef4ef;border:1px solid transparent;background:linear-gradient(#242a2a,#242a2a) padding-box,linear-gradient(135deg,#88968f,#303e38 40%,#687870) border-box;border-width:2px;border-radius:.35em;"
+  },
+  {
+    "id": "anodized",
+    "name": "Anodized rail",
+    "family": "Material",
+    "role": "secondary",
+    "label": "Connect",
+    "description": "Metallic rails framing a color panel.",
+    "icon": "plug",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:#385976;color:#fff;border:1px solid #536f89;background:linear-gradient(0deg,#819ab4 0 3px,#385976 3px calc(100% - 3px),#b1c4d6 calc(100% - 3px));border-radius:.35em;padding:.9em 1.25em;"
+  },
+  {
+    "id": "back",
+    "name": "Back tab",
+    "family": "Navigation",
+    "role": "utility",
+    "label": "Back",
+    "description": "Outlined back-arrow compartment.",
+    "icon": "back",
+    "kind": "lead-box",
+    "meta": "",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);border-radius:.4em;padding:.35em .9em .35em .4em;"
+  },
+  {
+    "id": "crumb",
+    "name": "Breadcrumb action",
+    "family": "Navigation",
+    "role": "utility",
+    "label": "Projects",
+    "description": "Text action with trailing separator.",
+    "icon": "chevron",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:transparent;color:var(--b-ink);border:1px solid var(--b-line);border:0;border-radius:0;padding:.4em .5em;gap:.8em;font-size:.92em;"
+  },
+  {
+    "id": "nav-pill",
+    "name": "Navigation marker",
+    "family": "Navigation",
+    "role": "utility",
+    "label": "Overview",
+    "description": "Active tab with bottom marker.",
+    "icon": "grid",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:transparent;color:var(--b-ink);border:1px solid var(--b-line);border:0;border-bottom:3px solid var(--b-accent);border-radius:0;padding:.65em .85em;"
+  },
+  {
+    "id": "nav-number",
+    "name": "Page index",
+    "family": "Navigation",
+    "role": "utility",
+    "label": "Page 02",
+    "description": "Compact number-led page action.",
+    "icon": "",
+    "kind": "number",
+    "meta": "02",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);border-radius:.25em;gap:.45em;padding:.5em .65em;"
+  },
+  {
+    "id": "external",
+    "name": "External link",
+    "family": "Navigation",
+    "role": "utility",
+    "label": "Open website",
+    "description": "Outbound action with upper corner glyph.",
+    "icon": "external",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);border-radius:.3em;align-items:flex-start;gap:1.3em;"
+  },
+  {
+    "id": "step-back",
+    "name": "Previous step",
+    "family": "Navigation",
+    "role": "utility",
+    "label": "Previous",
+    "description": "Chevron-shaped navigation edge.",
+    "icon": "back",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:var(--b-tint);color:var(--b-deep);border:1px solid var(--b-line);background:linear-gradient(45deg,transparent 8px,var(--b-tint) 8px) bottom left,linear-gradient(135deg,transparent 8px,var(--b-tint) 8px) top left;background-size:100% 51%;background-repeat:no-repeat;border:0;border-radius:0;padding-left:1.55em;"
+  },
+  {
+    "id": "scroll",
+    "name": "Scroll cue",
+    "family": "Navigation",
+    "role": "utility",
+    "label": "Scroll down",
+    "description": "Vertical icon with uppercase label.",
+    "icon": "down",
+    "kind": "orbit",
+    "meta": "",
+    "css": "background:transparent;color:var(--b-ink);border:1px solid var(--b-line);border:0;border-radius:0;flex-direction:column;gap:.45em;text-transform:uppercase;letter-spacing:.08em;font-size:.78em;"
+  },
+  {
+    "id": "map-pin",
+    "name": "Map action",
+    "family": "Navigation",
+    "role": "utility",
+    "label": "Find location",
+    "description": "Pin compartment and location action.",
+    "icon": "pin",
+    "kind": "lead-box",
+    "meta": "",
+    "css": "background:#dbe9dd;color:#244b34;border:1px solid #a4c3a8;border-radius:.9em;padding:.4em 1em .4em .4em;"
+  },
+  {
+    "id": "price",
+    "name": "Price CTA",
+    "family": "Commerce",
+    "role": "commerce",
+    "label": "Buy now",
+    "description": "Separated price and action regions.",
+    "icon": "cart",
+    "kind": "price",
+    "meta": "$49",
+    "css": "background:var(--b-accent);color:var(--b-on);border:1px solid var(--b-accent);border-radius:.45em;padding:0;gap:.8em;"
+  },
+  {
+    "id": "cart",
+    "name": "Cart counter",
+    "family": "Commerce",
+    "role": "commerce",
+    "label": "View cart",
+    "description": "Basket icon and quantity pill.",
+    "icon": "cart",
+    "kind": "lead-count",
+    "meta": "2",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);border-radius:.55em;padding:.65em .85em;"
+  },
+  {
+    "id": "checkout",
+    "name": "Checkout lock",
+    "family": "Commerce",
+    "role": "commerce",
+    "label": "Secure checkout",
+    "description": "Two-line trust cue.",
+    "icon": "lock",
+    "kind": "lead-detail",
+    "meta": "Encrypted checkout",
+    "css": "background:#244c3a;color:#fff;border:1px solid #244c3a;border-radius:.55em;text-align:left;justify-content:flex-start;padding:.75em 1em;"
+  },
+  {
+    "id": "wishlist",
+    "name": "Wishlist",
+    "family": "Commerce",
+    "role": "commerce",
+    "label": "Save to wishlist",
+    "description": "Selectable heart inside a slim frame.",
+    "icon": "heart",
+    "kind": "toggle-lead",
+    "meta": "",
+    "css": "background:transparent;color:var(--b-ink);border:1px solid var(--b-line);border-radius:999px;padding:.55em 1.05em;"
+  },
+  {
+    "id": "coupon",
+    "name": "Coupon ticket",
+    "family": "Commerce",
+    "role": "commerce",
+    "label": "Apply offer",
+    "description": "Discount ticket with dashed divider.",
+    "icon": "",
+    "kind": "coupon",
+    "meta": "15% OFF",
+    "css": "background:#f5ead0;color:#59401b;border:1px solid #b6a06f;border-style:dashed;border-radius:.35em;padding:.45em .8em;gap:.7em;"
+  },
+  {
+    "id": "bundle",
+    "name": "Bundle offer",
+    "family": "Commerce",
+    "role": "commerce",
+    "label": "View bundle",
+    "description": "Two-tier purchase action.",
+    "icon": "arrow",
+    "kind": "eyebrow",
+    "meta": "BUNDLE & SAVE",
+    "css": "background:#41352f;color:#fff3df;border:1px solid #6d5444;border-radius:.3em;text-align:left;justify-content:space-between;"
+  },
+  {
+    "id": "store",
+    "name": "Store pickup",
+    "family": "Commerce",
+    "role": "commerce",
+    "label": "Pick up in store",
+    "description": "Two-line fulfillment action.",
+    "icon": "pin",
+    "kind": "lead-detail",
+    "meta": "Check local availability",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);border-radius:.6em;text-align:left;justify-content:flex-start;padding:.7em .95em;"
+  },
+  {
+    "id": "gift",
+    "name": "Gift action",
+    "family": "Commerce",
+    "role": "commerce",
+    "label": "Send a gift",
+    "description": "Gift icon compartment.",
+    "icon": "gift",
+    "kind": "lead-box",
+    "meta": "",
+    "css": "background:#f1dfd9;color:#67372d;border:1px solid #d4afa3;border-radius:.45em;padding:.35em .9em .35em .35em;"
+  },
+  {
+    "id": "terminal",
+    "name": "Terminal command",
+    "family": "Tools",
+    "role": "utility",
+    "label": "Run task",
+    "description": "Monospace terminal prompt.",
+    "icon": "terminal",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:#1e2926;color:#dbf3db;border:1px solid #52685a;border-radius:.25em;font-family:ui-monospace,monospace;font-size:.9em;"
+  },
+  {
+    "id": "shortcut-dual",
+    "name": "Shortcut chord",
+    "family": "Tools",
+    "role": "utility",
+    "label": "Open palette",
+    "description": "Pair of separate key hints.",
+    "icon": "search",
+    "kind": "keys",
+    "meta": "Ctrl|K",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);border-radius:.55em;justify-content:space-between;font-size:.9em;"
+  },
+  {
+    "id": "code-file",
+    "name": "Code file",
+    "family": "Tools",
+    "role": "utility",
+    "label": "Open source",
+    "description": "File type tag and two-line action.",
+    "icon": "code",
+    "kind": "file",
+    "meta": "JS",
+    "css": "background:#e6e8ef;color:#313a52;border:1px solid #aab4c8;border-radius:.35em;text-align:left;gap:.8em;"
+  },
+  {
+    "id": "audio-record",
+    "name": "Record",
+    "family": "Tools",
+    "role": "utility",
+    "label": "Record audio",
+    "description": "Round record indicator.",
+    "icon": "record",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:#2e2c2d;color:#fff;border:1px solid #6b5558;border-radius:999px;padding:.7em 1.2em;"
+  },
+  {
+    "id": "play-card",
+    "name": "Media play",
+    "family": "Tools",
+    "role": "utility",
+    "label": "Play preview",
+    "description": "Circular icon and media duration.",
+    "icon": "play",
+    "kind": "disc-detail",
+    "meta": "0:45 · Preview",
+    "css": "background:#233c37;color:#fff;border:1px solid #233c37;border-radius:.75em;padding:.45em .85em .45em .45em;text-align:left;"
+  },
+  {
+    "id": "wave",
+    "name": "Audio monitor",
+    "family": "Tools",
+    "role": "utility",
+    "label": "Listen",
+    "description": "Graphic waveform inside the action.",
+    "icon": "wave",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:#e3e7f5;color:#37436d;border:1px solid #b3bdd8;border-radius:.5em;gap:.8em;"
+  },
+  {
+    "id": "filter-chip",
+    "name": "Filter chip",
+    "family": "Tools",
+    "role": "utility",
+    "label": "Filters",
+    "description": "Adjustment icon and count.",
+    "icon": "filter",
+    "kind": "lead-count",
+    "meta": "3",
+    "css": "background:var(--b-tint);color:var(--b-deep);border:1px solid var(--b-line);border-radius:999px;padding:.5em .8em;"
+  },
+  {
+    "id": "sort",
+    "name": "Sort control",
+    "family": "Tools",
+    "role": "utility",
+    "label": "Sort by date",
+    "description": "Label and dual-arrow glyph.",
+    "icon": "sort",
+    "kind": "standard",
+    "meta": "",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);border-radius:.25em;padding:.55em .85em;justify-content:space-between;min-width:10em;"
+  },
+  {
+    "id": "upload-zone",
+    "name": "Upload action",
+    "family": "Tools",
+    "role": "utility",
+    "label": "Upload file",
+    "description": "Vertical dashed upload affordance.",
+    "icon": "upload",
+    "kind": "vertical-detail",
+    "meta": "Choose a document",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);border:1px dashed var(--b-line);border-radius:.75em;flex-direction:column;gap:.5em;padding:.85em 1.3em;text-align:center;"
+  },
+  {
+    "id": "pin-tool",
+    "name": "Pin control",
+    "family": "Tools",
+    "role": "utility",
+    "label": "Pin",
+    "description": "Round-ended icon toggle.",
+    "icon": "pin",
+    "kind": "toggle-lead",
+    "meta": "",
+    "css": "background:var(--b-tint);color:var(--b-deep);border:1px solid var(--b-line);border-radius:.25em 999px 999px .25em;padding:.55em .9em;"
+  },
+  {
+    "id": "message",
+    "name": "Message action",
+    "family": "Communication",
+    "role": "secondary",
+    "label": "Send message",
+    "description": "Chat-bubble silhouette.",
+    "icon": "message",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:var(--b-accent);color:var(--b-on);border:1px solid var(--b-accent);border-radius:1em 1em 1em .15em;padding-inline:1.15em;"
+  },
+  {
+    "id": "call",
+    "name": "Call action",
+    "family": "Communication",
+    "role": "secondary",
+    "label": "Call us",
+    "description": "Round telephone icon and simple label.",
+    "icon": "phone",
+    "kind": "lead-disc",
+    "meta": "",
+    "css": "background:#dcebdd;color:#254d31;border:1px solid #a9c8ae;border-radius:.7em;padding:.35em .9em .35em .35em;"
+  },
+  {
+    "id": "mail",
+    "name": "Envelope",
+    "family": "Communication",
+    "role": "secondary",
+    "label": "Send an email",
+    "description": "Envelope-like diagonal inset.",
+    "icon": "mail",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);background:linear-gradient(155deg,transparent 49%,#c7cdc4 49% 50%,transparent 50%) right bottom/18px 12px no-repeat,var(--b-paper);border-radius:.3em;padding-right:1.55em;"
+  },
+  {
+    "id": "calendar",
+    "name": "Calendar date",
+    "family": "Communication",
+    "role": "secondary",
+    "label": "Book a meeting",
+    "description": "Date block beside meeting action.",
+    "icon": "calendar",
+    "kind": "date",
+    "meta": "08|DEC",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);border-radius:.45em;padding:.3em .85em .3em .35em;text-align:left;"
+  },
+  {
+    "id": "share",
+    "name": "Share action",
+    "family": "Communication",
+    "role": "secondary",
+    "label": "Share link",
+    "description": "Connected-node glyph in asymmetric frame.",
+    "icon": "share",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:transparent;color:var(--b-ink);border:1px solid var(--b-line);border-radius:1.2em .4em 1.2em .4em;padding-inline:1.2em;"
+  },
+  {
+    "id": "support",
+    "name": "Support desk",
+    "family": "Communication",
+    "role": "secondary",
+    "label": "Talk to support",
+    "description": "Two-line support action.",
+    "icon": "headset",
+    "kind": "lead-detail",
+    "meta": "We're here to help",
+    "css": "background:var(--b-tint);color:var(--b-deep);border:1px solid var(--b-line);border-radius:.85em;text-align:left;padding:.7em 1em;"
+  },
+  {
+    "id": "notification",
+    "name": "Inbox action",
+    "family": "Communication",
+    "role": "secondary",
+    "label": "Open inbox",
+    "description": "Square unread-counter action.",
+    "icon": "mail",
+    "kind": "lead-count",
+    "meta": "5",
+    "css": "background:#ececf4;color:#424568;border:1px solid #c1c4d8;border-radius:.25em;padding:.65em .8em;"
+  },
+  {
+    "id": "contact-card",
+    "name": "Contact card",
+    "family": "Communication",
+    "role": "secondary",
+    "label": "Contact sales",
+    "description": "Mini contact-card composition.",
+    "icon": "user",
+    "kind": "lead-detail",
+    "meta": "Business enquiries",
+    "css": "background:#f5f2ea;color:#443d2f;border:1px solid #c9c1ad;border-left:4px solid #97866c;border-radius:.2em;text-align:left;justify-content:flex-start;"
+  },
+  {
+    "id": "lock-action",
+    "name": "Locked action",
+    "family": "Functional",
+    "role": "utility",
+    "label": "Unlock account",
+    "description": "Dark lock compartment.",
+    "icon": "lock",
+    "kind": "lead-box",
+    "meta": "",
+    "css": "background:#25312e;color:#f4f7f2;border:1px solid #52685b;border-radius:.35em;padding:.35em .9em .35em .4em;"
+  },
+  {
+    "id": "verify",
+    "name": "Verification seal",
+    "family": "Functional",
+    "role": "utility",
+    "label": "Verify identity",
+    "description": "Outlined circular check.",
+    "icon": "check",
+    "kind": "lead-disc",
+    "meta": "",
+    "css": "background:#f4faf4;color:#2f5937;border:1px solid #a4c4a6;border-radius:.35em;padding:.35em .9em .35em .4em;"
+  },
+  {
+    "id": "alert-count",
+    "name": "Alert badge",
+    "family": "Functional",
+    "role": "utility",
+    "label": "Review issues",
+    "description": "Warning severity tag.",
+    "icon": "alert",
+    "kind": "tag",
+    "meta": "URGENT",
+    "css": "background:#f8ece2;color:#854527;border:1px solid #d8b59e;border-radius:.3em;"
+  },
+  {
+    "id": "resume",
+    "name": "Resume action",
+    "family": "Functional",
+    "role": "utility",
+    "label": "Resume task",
+    "description": "Play glyph with slim accent strip.",
+    "icon": "play",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);border-left:4px solid #507a58;border-radius:.25em;justify-content:flex-start;"
+  },
+  {
+    "id": "pause",
+    "name": "Pause action",
+    "family": "Functional",
+    "role": "utility",
+    "label": "Pause sync",
+    "description": "Two bars in a tactile action.",
+    "icon": "pause",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:#ece7dc;color:#4f493d;border:1px solid #bfb6a5;border-radius:.45em;box-shadow:inset 0 -2px #d1c6b3;"
+  },
+  {
+    "id": "retry",
+    "name": "Retry action",
+    "family": "Functional",
+    "role": "utility",
+    "label": "Try again",
+    "description": "Refresh glyph with dashed frame and outer rim.",
+    "icon": "refresh",
+    "kind": "lead",
+    "meta": "",
+    "css": "background:var(--b-paper);color:var(--b-ink);border:1px solid var(--b-line);border-style:dashed;border-radius:.4em;box-shadow:0 0 0 3px var(--b-tint);padding-inline:1.15em;"
   }
 ];
-const STUDIO_ICONS={"arrow":"M3 8h10M9 4l4 4-4 4","chevron":"M4 6l4 4 4-4","plus":"M8 3v10M3 8h10","settings":"M8 2v2M8 12v2M2 8h2M12 8h2M4 4l1.5 1.5M10.5 10.5 12 12M12 4l-1.5 1.5M5.5 10.5 4 12M8 5a3 3 0 1 0 0 6 3 3 0 0 0 0-6","bell":"M4 11h8l-1-2V6a3 3 0 0 0-6 0v3l-1 2M7 13h2","check":"m3 8 3 3 7-7","trash":"M3 4h10M6 4V2h4v2M4.5 4l.5 9h6l.5-9M7 6v5M9 6v5","alert":"M8 2l6 11H2L8 2zM8 6v3M8 11h.01","dot":"M8 5a3 3 0 1 0 0 6 3 3 0 0 0 0-6","download":"M8 2v8m-4-4 4 4 4-4M3 11v3h10v-3","search":"M7 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10m4 9 3 3","plug":"M6 2v4M10 2v4M4 6h8v2a4 4 0 0 1-8 0V6M8 12v2"};
-const STUDIO_BASE=".bs-button{--b-accent:var(--studio-accent,#284f46);--b-on:var(--studio-on,#fff);--b-tint:var(--studio-tint,#e2eee7);--b-deep:var(--studio-deep,#214b36);--b-paper:var(--studio-paper,#fff);--b-ink:var(--studio-ink,#242b27);--b-line:var(--studio-line,#aab5ac);--b-radius:var(--studio-radius,.5em);--b-size:var(--studio-button-size,14px);position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:.65em;box-sizing:border-box;max-width:100%;min-height:44px;padding:.78em 1.1em;font:600 var(--b-size)/1.15 var(--font-button,system-ui,sans-serif);letter-spacing:-.015em;text-decoration:none;cursor:pointer;border:1px solid transparent;border-radius:var(--b-radius);overflow:visible;text-align:center;vertical-align:middle;white-space:normal;touch-action:manipulation}.bs-button:focus-visible,.bs-split button:focus-visible{outline:3px solid #4479d9;outline-offset:4px}.bs-button:disabled,.bs-button[aria-disabled=true]{opacity:.5;cursor:not-allowed}.bs-button:active:not(:disabled){filter:brightness(.92)}.bs-content{position:relative;z-index:1;min-width:0;overflow-wrap:anywhere}.bs-icon{position:relative;z-index:1;display:inline-grid;place-items:center;flex:none;width:1.15em;height:1.15em}.bs-icon svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.bs-disc,.bs-tile{width:2.2em;height:2.2em;background:var(--b-on);color:var(--b-accent);padding:.45em;box-sizing:border-box}.bs-disc{border-radius:50%;background:#f7f7ee;color:#202721}.bs-tile{border-radius:.2em}.bs-offset .bs-content{padding:.8em 1em}.bs-offset .bs-icon{border-left:1px solid var(--b-line);padding:.8em;width:2.8em;height:auto;align-self:stretch;box-sizing:border-box}.bs-count{position:relative;z-index:1;border-radius:999px;background:var(--b-accent);color:var(--b-on);font-size:.75em;padding:.25em .55em}.bs-index{position:relative;z-index:1;font-size:.72em;letter-spacing:.08em;opacity:.78}.bs-keyhint{position:relative;z-index:1;border:1px solid var(--b-line);border-radius:.25em;padding:.2em .35em;font-size:.72em;font-family:monospace}.bs-detail{display:grid;gap:.3em}.bs-detail small{font-size:.72em;font-weight:400;opacity:.83}.bs-button.bs-button[aria-pressed=true]{background:var(--b-tint);color:var(--b-deep);border-color:var(--b-accent)}.bs-button[aria-busy=true]{cursor:progress}.bs-button[aria-busy=true] .bs-icon{animation:bs-spin .8s linear infinite}.bs-button.bs-button[data-state=success]{background:#dcece0;color:#24543b;border-color:#a9cbb4}.bs-button.bs-button[data-state=error]{background:#f8e6e0;color:#982d27;border-color:#e4bbb1}.bs-meter{position:absolute;bottom:0;left:0;height:3px;width:var(--bs-progress,0%);background:var(--b-accent);border-radius:inherit}.bs-split{display:inline-flex;position:relative;max-width:100%}.bs-split .bs-button{border-radius:.55em 0 0 .55em}.bs-split .bs-menu-trigger{border:1px solid var(--b-line,#aab5ac);border-left:0;background:var(--b-paper,#fff);color:var(--b-ink,#242b27);font:inherit;min-width:44px;border-radius:0 .55em .55em 0;cursor:pointer}.bs-menu{position:absolute;right:0;top:calc(100% + 6px);z-index:10;background:#fff;color:#222;border:1px solid #d4d8d3;border-radius:8px;padding:4px;min-width:120px;box-shadow:0 8px 20px #0002}.bs-menu[hidden]{display:none}.bs-menu button{display:block;width:100%;text-align:left;background:none;border:0;padding:8px;cursor:pointer;color:inherit}.bs-menu button:hover{background:#eef0ed}.bs-visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.bs-button[data-motion=lift]:not(:disabled){transition:transform .18s ease,filter .18s ease}.bs-button[data-motion=lift]:hover:not(:disabled){transform:translateY(-3px)}.bs-button[data-motion=press]:not(:disabled){transition:transform .15s ease}.bs-button[data-motion=press]:active:not(:disabled){transform:scale(.96)}.bs-button[data-motion=glow]:not(:disabled){transition:box-shadow .2s ease}.bs-button[data-motion=glow]:hover:not(:disabled){box-shadow:0 0 0 4px #718c7730,0 3px 10px #0002}.bs-button[data-motion=sweep]{overflow:hidden}.bs-button[data-motion=sweep]::after{content:\"\";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:linear-gradient(110deg,transparent 25%,#ffffff55 50%,transparent 75%);transform:translateX(-120%);transition:transform .45s ease}.bs-button[data-motion=sweep]:hover:not(:disabled)::after{transform:translateX(120%)}.bs-button[data-motion=icon] .bs-icon{transition:transform .2s ease}.bs-button[data-motion=icon]:hover:not(:disabled) .bs-icon{transform:translateX(3px)}.bs-button[data-motion=fade]{transition:filter .2s ease}.bs-button[data-motion=fade]:hover:not(:disabled){filter:brightness(.88)}.bs-button.bs-notch:focus-visible,.bs-button.bs-chevron:focus-visible{box-shadow:inset 0 0 0 3px #4479d9,inset 0 0 0 6px #fff}.bs-button[aria-busy=true][data-state=loading] .bs-icon{display:inline-grid}@keyframes bs-spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.bs-button,.bs-button::after,.bs-button .bs-icon{transition:none!important;animation:none!important;transform:none!important}}";
+const STUDIO_ICONS={"arrow":"M3 8h10M9 4l4 4-4 4","chevron":"M4 6l4 4 4-4","plus":"M8 3v10M3 8h10","settings":"M8 2v2M8 12v2M2 8h2M12 8h2M4 4l1.5 1.5M10.5 10.5 12 12M12 4l-1.5 1.5M5.5 10.5 4 12M8 5a3 3 0 1 0 0 6 3 3 0 0 0 0-6","bell":"M4 11h8l-1-2V6a3 3 0 0 0-6 0v3l-1 2M7 13h2","check":"m3 8 3 3 7-7","trash":"M3 4h10M6 4V2h4v2M4.5 4l.5 9h6l.5-9M7 6v5M9 6v5","alert":"M8 2l6 11H2L8 2zM8 6v3M8 11h.01","dot":"M8 5a3 3 0 1 0 0 6 3 3 0 0 0 0-6","download":"M8 2v8m-4-4 4 4 4-4M3 11v3h10v-3","search":"M7 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10m4 9 3 3","plug":"M6 2v4M10 2v4M4 6h8v2a4 4 0 0 1-8 0V6M8 12v2","user":"M8 2.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5M3 13v-1a5 5 0 0 1 10 0v1","edit":"m3 11-1 3 3-1 8-8-2-2-8 8M9 4l2 2","star":"m8 2 1.8 4 4.4.5-3.2 3 .9 4.3L8 11.5l-3.9 2.3.9-4.3-3.2-3 4.4-.5L8 2z","power":"M8 2v6M4 4a5.5 5.5 0 1 0 8 0","play":"M5 3l8 5-8 5z","mic":"M6 4a2 2 0 0 1 4 0v4a2 2 0 0 1-4 0zM3 7v1a5 5 0 0 0 10 0V7M8 13v2","unlock":"M4 7V5a4 4 0 0 1 7-2M3 7h10v7H3z","eye":"M1.5 8S4 3.5 8 3.5 14.5 8 14.5 8 12 12.5 8 12.5 1.5 8 1.5 8zM8 6a2 2 0 1 0 0 4 2 2 0 0 0 0-4","lock":"M4 7V5a4 4 0 0 1 8 0v2M3 7h10v7H3z","back":"M13 8H3m4-4-4 4 4 4","grid":"M2.5 2.5h4v4h-4zM9.5 2.5h4v4h-4zM2.5 9.5h4v4h-4zM9.5 9.5h4v4h-4z","external":"M8 3h5v5M13 3 6 10M6 3H3v10h10v-3","down":"M8 2v12m-4-4 4 4 4-4","pin":"M8 14s5-5 5-8a5 5 0 1 0-10 0c0 3 5 8 5 8zM8 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4","cart":"M1 2h2l2 8h8l2-6H4M6 13h.01M12 13h.01","heart":"M8 13 2.5 7.5a3.3 3.3 0 0 1 5.5-3 3.3 3.3 0 0 1 5.5 3L8 13z","gift":"M2 7h12v7H2zM1 4h14v3H1zM8 4v10M8 4C3 4 3 0 5.5 1 7 1.5 8 4 8 4c5 0 5-4 2.5-3C9 1.5 8 4 8 4z","terminal":"m3 4 4 4-4 4M9 12h4","code":"m5 4-4 4 4 4m6-8 4 4-4 4M9 2 7 14","record":"M8 3a5 5 0 1 0 0 10 5 5 0 0 0 0-10z","wave":"M2 6v4M5 3v10M8 5v6M11 2v12M14 6v4","filter":"M2 3h12L9 8v5l-2 1V8z","sort":"M5 2v12m-3-9 3-3 3 3M11 14V2m-3 9 3 3 3-3","upload":"M8 11V2m-4 4 4-4 4 4M3 11v3h10v-3","message":"M2 3h12v9H6l-4 3z","phone":"M4 2 2 4c0 5 5 10 10 10l2-2-4-3-2 2C5 9 5 7 5 7l2-2z","mail":"M2 3h12v10H2zM2 4l6 5 6-5","calendar":"M2 4h12v10H2zM5 2v4M11 2v4M2 7h12","share":"M4 7a2 2 0 1 0 0 4 2 2 0 0 0 0-4M12 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4M12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4M6 8l4-3M6 10l4 2","headset":"M2 9V7a6 6 0 0 1 12 0v2M2 8h3v4H2zM11 8h3v4h-3zM14 12v2H9","pause":"M5 3v10M11 3v10","refresh":"M13 6a5 5 0 1 0 0 5M13 2v4H9"};
+const STUDIO_BASE=".bs-button{--b-accent:var(--studio-accent,#284f46);--b-on:var(--studio-on,#fff);--b-tint:var(--studio-tint,#e2eee7);--b-deep:var(--studio-deep,#214b36);--b-paper:var(--studio-paper,#fff);--b-ink:var(--studio-ink,#242b27);--b-line:var(--studio-line,#aab5ac);--b-radius:var(--studio-radius,.5em);--b-size:var(--studio-button-size,14px);position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:.65em;box-sizing:border-box;max-width:100%;min-height:44px;padding:.78em 1.1em;font:600 var(--b-size)/1.15 var(--font-button,system-ui,sans-serif);letter-spacing:-.015em;text-decoration:none;cursor:pointer;border:1px solid transparent;border-radius:var(--b-radius);overflow:visible;text-align:center;vertical-align:middle;white-space:normal;touch-action:manipulation}.bs-button:focus-visible,.bs-split button:focus-visible{outline:3px solid #4479d9;outline-offset:4px}.bs-button:disabled,.bs-button[aria-disabled=true]{opacity:.5;cursor:not-allowed}.bs-button:active:not(:disabled){filter:brightness(.92)}.bs-content{position:relative;z-index:1;min-width:0;overflow-wrap:anywhere}.bs-icon{position:relative;z-index:1;display:inline-grid;place-items:center;flex:none;width:1.15em;height:1.15em}.bs-icon svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.bs-disc,.bs-tile{width:2.2em;height:2.2em;background:var(--b-on);color:var(--b-accent);padding:.45em;box-sizing:border-box}.bs-disc{border-radius:50%;background:#f7f7ee;color:#202721}.bs-tile{border-radius:.2em}.bs-offset .bs-content{padding:.8em 1em}.bs-offset .bs-icon{border-left:1px solid var(--b-line);padding:.8em;width:2.8em;height:auto;align-self:stretch;box-sizing:border-box}.bs-count{position:relative;z-index:1;border-radius:999px;background:var(--b-accent);color:var(--b-on);font-size:.75em;padding:.25em .55em}.bs-index{position:relative;z-index:1;font-size:.72em;letter-spacing:.08em;opacity:.78}.bs-keyhint{position:relative;z-index:1;border:1px solid var(--b-line);border-radius:.25em;padding:.2em .35em;font-size:.72em;font-family:monospace}.bs-detail{display:grid;gap:.3em}.bs-detail small{font-size:.72em;font-weight:400;opacity:.83}.bs-button.bs-button[aria-pressed=true]{background:var(--b-tint);color:var(--b-deep);border-color:var(--b-accent)}.bs-button[aria-busy=true]{cursor:progress}.bs-button[aria-busy=true] .bs-icon{animation:bs-spin .8s linear infinite}.bs-button.bs-button[data-state=success]{background:#dcece0;color:#24543b;border-color:#a9cbb4}.bs-button.bs-button[data-state=error]{background:#f8e6e0;color:#982d27;border-color:#e4bbb1}.bs-meter{position:absolute;bottom:0;left:0;height:3px;width:var(--bs-progress,0%);background:var(--b-accent);border-radius:inherit}.bs-split{display:inline-flex;position:relative;max-width:100%}.bs-split .bs-button{border-radius:.55em 0 0 .55em}.bs-split .bs-menu-trigger{border:1px solid var(--b-line,#aab5ac);border-left:0;background:var(--b-paper,#fff);color:var(--b-ink,#242b27);font:inherit;min-width:44px;border-radius:0 .55em .55em 0;cursor:pointer}.bs-menu{position:absolute;right:0;top:calc(100% + 6px);z-index:10;background:#fff;color:#222;border:1px solid #d4d8d3;border-radius:8px;padding:4px;min-width:120px;box-shadow:0 8px 20px #0002}.bs-menu[hidden]{display:none}.bs-menu button{display:block;width:100%;text-align:left;background:none;border:0;padding:8px;cursor:pointer;color:inherit}.bs-menu button:hover{background:#eef0ed}.bs-visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.bs-button[data-motion=lift]:not(:disabled){transition:transform .18s ease,filter .18s ease}.bs-button[data-motion=lift]:hover:not(:disabled){transform:translateY(-3px)}.bs-button[data-motion=press]:not(:disabled){transition:transform .15s ease}.bs-button[data-motion=press]:active:not(:disabled){transform:scale(.96)}.bs-button[data-motion=glow]:not(:disabled){transition:box-shadow .2s ease}.bs-button[data-motion=glow]:hover:not(:disabled){box-shadow:0 0 0 4px #718c7730,0 3px 10px #0002}.bs-button[data-motion=sweep]{overflow:hidden}.bs-button[data-motion=sweep]::after{content:\"\";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:linear-gradient(110deg,transparent 25%,#ffffff55 50%,transparent 75%);transform:translateX(-120%);transition:transform .45s ease}.bs-button[data-motion=sweep]:hover:not(:disabled)::after{transform:translateX(120%)}.bs-button[data-motion=icon] .bs-icon{transition:transform .2s ease}.bs-button[data-motion=icon]:hover:not(:disabled) .bs-icon{transform:translateX(3px)}.bs-button[data-motion=fade]{transition:filter .2s ease}.bs-button[data-motion=fade]:hover:not(:disabled){filter:brightness(.88)}.bs-button.bs-notch:focus-visible,.bs-button.bs-chevron:focus-visible{box-shadow:inset 0 0 0 3px #4479d9,inset 0 0 0 6px #fff}.bs-button[aria-busy=true][data-state=loading] .bs-icon{display:inline-grid}@keyframes bs-spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.bs-button,.bs-button::after,.bs-button .bs-icon{transition:none!important;animation:none!important;transform:none!important}}\n\n/* Shared visual composition details */\n.bs-button .bs-leading-disc,.bs-button .bs-leading-box{width:2.25em;height:2.25em;padding:.46em;background:var(--b-tint);color:var(--b-deep);border:1px solid var(--b-line);box-sizing:border-box;border-radius:.35em}\n.bs-button .bs-leading-disc{border-radius:50%}.bs-button .bs-leading-box{background:var(--b-paper);color:var(--b-ink)}\n.bs-button .bs-orbit{width:2.8em;height:2.8em;padding:.75em;border-radius:50%;border:1px solid var(--b-line);outline:1px solid var(--b-line);outline-offset:3px;background:var(--b-paper);color:var(--b-ink)}\n.bs-button .bs-number{position:relative;z-index:1;font:400 1.5em/1 Georgia,serif;color:inherit;border-right:1px solid currentColor;padding-right:.45em}\n.bs-button .bs-eyebrow{display:block;font-size:.63em;letter-spacing:.12em;font-weight:700;opacity:.83;margin-bottom:.22em;text-transform:uppercase}\n.bs-button .bs-mono{position:relative;z-index:1;display:grid;place-items:center;font-family:Georgia,serif;font-weight:400;font-size:1.3em;min-width:1.7em;min-height:1.7em;border:1px solid currentColor}\n.bs-button .bs-tag{position:relative;z-index:1;display:inline-block;border:1px solid currentColor;border-radius:.2em;padding:.2em .42em;font-size:.68em;font-weight:600;letter-spacing:.025em;white-space:nowrap}\n.bs-button .bs-price,.bs-button .bs-flag{position:relative;z-index:1;align-self:stretch;display:grid;place-items:center;padding:.65em .85em;background:var(--b-on);color:var(--b-accent);border-radius:.28em 0 0 .28em;font-weight:750}\n.bs-button .bs-flag{background:#dae7cb;color:#273a25;border-radius:.13em 0 0 .13em;font-size:.75em;letter-spacing:.08em}\n.bs-button .bs-price+.bs-content,.bs-button .bs-flag+.bs-content{padding:.75em 0}.bs-button .bs-price~.bs-icon,.bs-button .bs-flag~.bs-icon{margin-right:.65em}\n.bs-button .bs-coupon{position:relative;z-index:1;border-right:1px dashed currentColor;padding-right:.7em;font-size:.85em;font-weight:750}\n.bs-button .bs-date{position:relative;z-index:1;display:grid;text-align:center;line-height:1.05;border:1px solid var(--b-line);border-radius:.25em;padding:.25em .4em;min-width:2.6em;background:var(--b-tint);color:var(--b-deep);font-size:.95em}.bs-button .bs-date small{font-size:.63em;letter-spacing:.06em}\n.bs-button .bs-file{position:relative;z-index:1;font:700 .82em/1 ui-monospace,monospace;padding:.7em .4em;border-radius:.18em;background:#313a52;color:#fff}\n.bs-button .bs-keygroup{display:inline-flex;gap:.2em;position:relative;z-index:1}\n.bs-button.bs-audio-record .bs-icon{color:#f59994}.bs-button.bs-audio-record .bs-icon svg{fill:currentColor}\n.bs-button.bs-inline-check .bs-icon{border:1px solid var(--b-line);border-radius:.2em;padding:2px;box-sizing:content-box}\n.bs-button.bs-inline-check[aria-pressed=false] .bs-icon svg{opacity:0}\n.bs-button.bs-wishlist[aria-pressed=true] .bs-icon svg,.bs-button.bs-pin-tool[aria-pressed=true] .bs-icon svg,.bs-button.bs-dot-switch[aria-pressed=true] .bs-icon svg{fill:currentColor}\n.bs-button.bs-price,.bs-button.bs-dual-label{overflow:hidden}\n.bs-button.bs-price[data-state]:not([data-state=idle]),.bs-button.bs-dual-label[data-state]:not([data-state=idle]){padding:.7em 1em}\n";
 const STUDIO_RUNTIME="function studioActivate(root=document){root.querySelectorAll(\"[data-bs-kind]\").forEach(el=>{if(el.dataset.bound)return;el.dataset.bound=\"1\";const kind=el.dataset.bsKind;if(kind===\"split\"){const trigger=el.querySelector(\".bs-menu-trigger\"),menu=el.querySelector(\".bs-menu\");trigger.addEventListener(\"click\",()=>{menu.hidden=!menu.hidden;trigger.setAttribute(\"aria-expanded\",String(!menu.hidden));if(!menu.hidden)menu.querySelector(\"button\").focus()});el.addEventListener(\"keydown\",e=>{if(e.key===\"Escape\"){menu.hidden=true;trigger.setAttribute(\"aria-expanded\",\"false\");trigger.focus()}});menu.addEventListener(\"click\",e=>{if(e.target.tagName===\"BUTTON\"){menu.hidden=true;trigger.setAttribute(\"aria-expanded\",\"false\");trigger.focus();el.dispatchEvent(new CustomEvent(\"studio-select\",{bubbles:true,detail:e.target.textContent}))}});el.addEventListener(\"focusout\",e=>{if(!el.contains(e.relatedTarget)){menu.hidden=true;trigger.setAttribute(\"aria-expanded\",\"false\")}})}else if(kind===\"toggle\"){el.addEventListener(\"click\",()=>{if(el.disabled||el.getAttribute(\"aria-disabled\")===\"true\")return;el.setAttribute(\"aria-pressed\",String(el.getAttribute(\"aria-pressed\")!==\"true\"))})}else if(kind===\"progress\"){let timer;el.dataset.defaultLabel=el.querySelector(\".bs-content\").textContent;el.addEventListener(\"click\",()=>{if(el.disabled)return;if(timer){clearInterval(timer);timer=null;el.removeAttribute(\"aria-busy\");el.querySelector(\".bs-content\").textContent=el.dataset.defaultLabel||\"Install update\";el.style.setProperty(\"--bs-progress\",\"0%\");return}let n=0;delete el.dataset.state;el.style.setProperty(\"--bs-progress\",\"0%\");el.setAttribute(\"aria-busy\",\"true\");el.querySelector(\".bs-content\").textContent=\"Cancel · 0%\";timer=setInterval(()=>{n+=10;el.style.setProperty(\"--bs-progress\",n+\"%\");el.querySelector(\".bs-content\").textContent=\"Cancel · \"+n+\"%\";if(n>=100){clearInterval(timer);timer=null;el.removeAttribute(\"aria-busy\");el.querySelector(\".bs-content\").textContent=\"Complete\";el.dataset.state=\"success\"}},180)})}})}\nif(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",()=>studioActivate());else studioActivate();";
-
 /* Optional component behavior */
 function studioActivate(root=document){root.querySelectorAll("[data-bs-kind]").forEach(el=>{if(el.dataset.bound)return;el.dataset.bound="1";const kind=el.dataset.bsKind;if(kind==="split"){const trigger=el.querySelector(".bs-menu-trigger"),menu=el.querySelector(".bs-menu");trigger.addEventListener("click",()=>{menu.hidden=!menu.hidden;trigger.setAttribute("aria-expanded",String(!menu.hidden));if(!menu.hidden)menu.querySelector("button").focus()});el.addEventListener("keydown",e=>{if(e.key==="Escape"){menu.hidden=true;trigger.setAttribute("aria-expanded","false");trigger.focus()}});menu.addEventListener("click",e=>{if(e.target.tagName==="BUTTON"){menu.hidden=true;trigger.setAttribute("aria-expanded","false");trigger.focus();el.dispatchEvent(new CustomEvent("studio-select",{bubbles:true,detail:e.target.textContent}))}});el.addEventListener("focusout",e=>{if(!el.contains(e.relatedTarget)){menu.hidden=true;trigger.setAttribute("aria-expanded","false")}})}else if(kind==="toggle"){el.addEventListener("click",()=>{if(el.disabled||el.getAttribute("aria-disabled")==="true")return;el.setAttribute("aria-pressed",String(el.getAttribute("aria-pressed")!=="true"))})}else if(kind==="progress"){let timer;el.dataset.defaultLabel=el.querySelector(".bs-content").textContent;el.addEventListener("click",()=>{if(el.disabled)return;if(timer){clearInterval(timer);timer=null;el.removeAttribute("aria-busy");el.querySelector(".bs-content").textContent=el.dataset.defaultLabel||"Install update";el.style.setProperty("--bs-progress","0%");return}let n=0;delete el.dataset.state;el.style.setProperty("--bs-progress","0%");el.setAttribute("aria-busy","true");el.querySelector(".bs-content").textContent="Cancel · 0%";timer=setInterval(()=>{n+=10;el.style.setProperty("--bs-progress",n+"%");el.querySelector(".bs-content").textContent="Cancel · "+n+"%";if(n>=100){clearInterval(timer);timer=null;el.removeAttribute("aria-busy");el.querySelector(".bs-content").textContent="Complete";el.dataset.state="success"}},180)})}})}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",()=>studioActivate());else studioActivate();
 /* Showcase controls */
-(()=>{"use strict";const $=s=>document.querySelector(s), C=STUDIO_CATALOG, dialog=$("#inspector"), cards=$("#cards"), palettes={forest:["#284f46","#fff","#e2eee7","#214b36"],blue:["#3155b8","#fff","#e4eafa","#233f88"],red:["#aa352d","#fff","#f8e5e0","#8a2a24"],ink:["#292d2b","#fff","#e5e8e3","#272e29"]};let family="All",savedOnly=false,selected=null,saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem("studio.saved")||"[]"))}catch{}const escape=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));const icon=(n,cls="")=>n?'<span class="bs-icon '+cls+'" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="'+STUDIO_ICONS[n]+'"></path></svg></span>':"";function tokenStyle(surface=$("#surface").value){const p=palettes[$("#palette").value],sz=$("#size").value;return "--b-accent:"+p[0]+";--b-on:"+p[1]+";--b-tint:"+p[2]+";--b-deep:"+p[3]+";--b-size:"+sz+"px;"+(surface==="dark"?"--b-paper:#35413b;--b-ink:#f1f5ef;--b-line:#829187;":"")}function markup(item,label=item.label,motion="none",state="idle"){let k=item.kind,disabled=state==="disabled"||state==="loading",ico=icon(item.icon,k==="disc"?"bs-disc":k==="tile"?"bs-tile":""),txt='<span class="bs-content">'+escape(label)+'</span>';if(k==="detail")txt='<span class="bs-content bs-detail">'+escape(label)+'<small>'+ (item.id==="download"?"PDF · document":"Choose a convenient time")+'</small></span>';if(k==="icon")txt='<span class="bs-visually-hidden">'+escape(label)+'</span>';if(k==="count")txt+='<span class="bs-count">3</span>';if(k==="index")txt='<span class="bs-index">01 /</span>'+txt;if(k==="shortcut")txt+='<kbd class="bs-keyhint">⌘ K</kbd>';if(k==="progress")txt+='<span class="bs-meter" aria-hidden="true"></span>';if(state==="loading"){txt='<span class="bs-content">Working…</span>';ico='<span class="bs-icon" aria-hidden="true">◌</span>'}else if(state==="success"){txt='<span class="bs-content">Completed</span>';ico=icon("check")}else if(state==="error"){txt='<span class="bs-content">Try again</span>';ico=icon("alert")}if(k==="progress"&&!txt.includes("bs-meter"))txt+='<span class="bs-meter" aria-hidden="true"></span>';let attr=' class="bs-button bs-'+item.id+'" type="button" style="'+tokenStyle()+'" data-motion="'+motion+'" data-state="'+state+'"'+(disabled?' disabled':'')+(state==="loading"?' aria-busy="true"':'')+(k==="toggle"?' aria-pressed="false" data-bs-kind="toggle"':'')+(k==="progress"?' data-bs-kind="progress"':'');let button='<button'+attr+'>'+((k==="icon"||item.id==="badge"||item.id==="status")?ico+txt:txt+ico)+'</button>';if(k==="split")button='<div class="bs-split" style="'+tokenStyle()+'" data-bs-kind="split">'+button+'<button type="button" class="bs-menu-trigger" aria-label="Export options" aria-expanded="false" '+(disabled?'disabled':'')+'>▾</button><div class="bs-menu" hidden><button type="button">PDF</button><button type="button">CSV</button></div></div>';return button}function families(){const f=["All",...new Set(C.map(x=>x.family))];$("#families").innerHTML=f.map(x=>'<button type="button" data-family="'+x+'" aria-pressed="'+(x===family)+'">'+(x==="All"?"All designs":x)+'<span>'+C.filter(y=>x==="All"||x===y.family).length+'</span></button>').join("")}function render(){let q=$("#search").value.trim().toLowerCase(),list=C.filter(x=>(family==="All"||x.family===family)&&(!savedOnly||saved.has(x.id))&&[x.name,x.family,x.description,x.role,x.label].join(" ").toLowerCase().includes(q));$("#heading").textContent=family==="All"?"All designs":family;$("#count").textContent=list.length+" of "+C.length+" distinct designs";$("#empty").hidden=!!list.length;cards.innerHTML=list.map(x=>'<article class="card"><div class="stage" data-surface="'+$("#surface").value+'">'+markup(x)+'</div><div class="card-meta"><div class="meta-top"><h3>'+escape(x.name)+'</h3><button class="star" type="button" aria-label="Save '+escape(x.name)+'" aria-pressed="'+saved.has(x.id)+'" data-save="'+x.id+'">'+(saved.has(x.id)?"★":"☆")+'</button></div><p>'+escape(x.description)+'</p><div class="card-bottom"><span>'+escape(x.family)+' · '+escape(x.role)+'</span><button type="button" data-inspect="'+x.id+'">Customize ↗</button></div></div></article>').join("");studioActivate(cards)}function refresh(){if(!selected)return;let label=$("#label").value.trim()||selected.label,motion=$("#motion").value,state=$("#state").value;$("#detail-preview").dataset.surface=$("#surface").value;$("#detail-preview").innerHTML=markup(selected,label,motion,state);studioActivate($("#detail-preview"));$("#code").textContent=markup(selected,label,motion,state)}function open(id){selected=C.find(x=>x.id===id);$("#detail-name").textContent=selected.name;$("#detail-desc").textContent=selected.description;$("#label").value=selected.label;$("#motion").value="none";$("#state").value="idle";refresh();dialog.showModal()}let toastTimer;function toast(msg){const t=$("#toast");if(dialog.open)dialog.append(t);else document.body.append(t);t.textContent=msg;t.dataset.visible="true";clearTimeout(toastTimer);toastTimer=setTimeout(()=>delete t.dataset.visible,1800)}async function copy(value){try{if(navigator.clipboard&&isSecureContext)await navigator.clipboard.writeText(value);else{const t=document.createElement("textarea");t.value=value;(dialog.open?dialog:document.body).append(t);t.select();let ok=document.execCommand("copy");t.remove();if(!ok)throw Error("clipboard")}toast("Copied to clipboard")}catch{toast("Copy unavailable; select the code manually");$("#code").textContent=value}}$("#families").addEventListener("click",e=>{let b=e.target.closest("[data-family]");if(b){family=b.dataset.family;families();render();$("#families").querySelector('[data-family="'+family+'"]').focus()}});["search","surface","palette","size"].forEach(id=>$("#"+id).addEventListener(id==="search"?"input":"change",()=>{render();refresh()}));$("#favorites").addEventListener("click",e=>{savedOnly=!savedOnly;e.currentTarget.setAttribute("aria-pressed",String(savedOnly));render()});cards.addEventListener("click",e=>{let b=e.target.closest("[data-inspect],[data-save]");if(!b)return;if(b.dataset.inspect)open(b.dataset.inspect);else{let id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem("studio.saved",JSON.stringify([...saved]))}catch{}render();cards.querySelector('[data-save="'+id+'"]')?.focus()}});["label","motion","state"].forEach(id=>$("#"+id).addEventListener(id==="label"?"input":"change",refresh));dialog.addEventListener("click",e=>{const b=e.target.closest("[data-copy]");if(!b||!selected)return;let m=markup(selected,$("#label").value.trim()||selected.label,$("#motion").value,$("#state").value),c=STUDIO_BASE+"\n.bs-button.bs-"+selected.id+"{"+selected.css+"}",r=["toggle","split","progress"].includes(selected.kind)?STUDIO_RUNTIME:"";const out={html:m,css:c,js:r,all:'<!doctype html>\n<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Button preview</title><style>'+c+'</style><body>'+m+(r?'<script>'+r+'<\/script>':'')+'</body></html>'}[b.dataset.copy];$("#code").textContent=out||"No JavaScript required.";if(out)copy(out)});dialog.addEventListener("close",()=>{document.body.append($("#toast"));cards.querySelector('[data-inspect="'+selected?.id+'"]')?.focus()});families();render()})();
+(()=>{"use strict";const $=s=>document.querySelector(s), C=STUDIO_CATALOG, dialog=$("#inspector"), cards=$("#cards"), palettes={forest:["#284f46","#fff","#e2eee7","#214b36"],blue:["#3155b8","#fff","#e4eafa","#233f88"],red:["#aa352d","#fff","#f8e5e0","#8a2a24"],ink:["#292d2b","#fff","#e5e8e3","#272e29"]};let family="All",savedOnly=false,selected=null,saved=new Set(),page=0;const pageSize=36;try{saved=new Set(JSON.parse(localStorage.getItem("studio.saved")||"[]"))}catch{}const escape=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));const icon=(n,cls="")=>n?'<span class="bs-icon '+cls+'" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="'+STUDIO_ICONS[n]+'"></path></svg></span>':"";function tokenStyle(surface=$("#surface").value){const p=palettes[$("#palette").value],sz=$("#size").value;return "--b-accent:"+p[0]+";--b-on:"+p[1]+";--b-tint:"+p[2]+";--b-deep:"+p[3]+";--b-size:"+sz+"px;"+(surface==="dark"?"--b-paper:#35413b;--b-ink:#f1f5ef;--b-line:#829187;":"")}function markup(item,label=item.label,motion="none",state="idle"){
+let k=item.kind,meta=item.meta||"",disabled=state==="disabled"||state==="loading",ico=icon(item.icon,k==="disc"?"bs-disc":k==="tile"?"bs-tile":k==="lead-disc"||k==="disc-detail"?"bs-leading-disc":k==="lead-box"?"bs-leading-box":k==="orbit"?"bs-orbit":""),txt='<span class="bs-content">'+escape(label)+'</span>';
+const detail=value=>'<span class="bs-content bs-detail">'+escape(label)+'<small>'+escape(value)+'</small></span>';
+let leading=["lead","lead-disc","lead-box","toggle-lead","lead-count","lead-detail","disc-detail","vertical-detail","orbit","icon"].includes(k)||["badge","status"].includes(item.id);
+if(["detail","lead-detail","disc-detail","vertical-detail"].includes(k))txt=detail(meta||(item.id==="download"?"PDF · document":"Choose a convenient time"));
+if(k==="eyebrow")txt='<span class="bs-content"><small class="bs-eyebrow">'+escape(meta)+'</small>'+escape(label)+'</span>';
+if(k==="icon")txt='<span class="bs-visually-hidden">'+escape(label)+'</span>';
+if(["count","lead-count"].includes(k))txt+='<span class="bs-count">'+escape(meta||"3")+'</span>';
+if(k==="index")txt='<span class="bs-index">01 /</span>'+txt;
+if(k==="number")txt='<span class="bs-number">'+escape(meta)+'</span>'+txt;
+if(k==="monogram")txt='<span class="bs-mono" aria-hidden="true">'+escape(meta)+'</span>'+txt;
+if(k==="tag")txt+='<span class="bs-tag">'+escape(meta)+'</span>';
+if(["price","flag","coupon"].includes(k))txt='<span class="bs-'+k+'">'+escape(meta)+'</span>'+txt;
+if(k==="shortcut")txt+='<kbd class="bs-keyhint">⌘ K</kbd>';
+if(k==="keys")txt+='<span class="bs-keygroup">'+meta.split("|").map(v=>'<kbd class="bs-keyhint">'+escape(v)+'</kbd>').join("")+'</span>';
+if(k==="file")txt='<span class="bs-file">'+escape(meta)+'</span>'+detail("Source file");
+if(k==="date"){const [day,month]=meta.split("|");txt='<span class="bs-date">'+escape(day)+'<small>'+escape(month)+'</small></span>'+txt}
+if(k==="progress")txt+='<span class="bs-meter" aria-hidden="true"></span>';
+if(state==="loading"){txt='<span class="bs-content">Working…</span>';ico='<span class="bs-icon" aria-hidden="true">◌</span>'}else if(state==="success"){txt='<span class="bs-content">Completed</span>';ico=icon("check")}else if(state==="error"){txt='<span class="bs-content">Try again</span>';ico=icon("alert")}
+if(k==="progress"&&!txt.includes("bs-meter"))txt+='<span class="bs-meter" aria-hidden="true"></span>';
+let attr=' class="bs-button bs-'+item.id+'" type="button" style="'+tokenStyle()+'" data-motion="'+motion+'" data-state="'+state+'"'+(disabled?' disabled':'')+(state==="loading"?' aria-busy="true"':'')+(["toggle","toggle-lead"].includes(k)?' aria-pressed="false" data-bs-kind="toggle"':'')+(k==="progress"?' data-bs-kind="progress"':'');
+let button='<button'+attr+'>'+(leading?ico+txt:txt+ico)+'</button>';
+if(k==="split")button='<div class="bs-split" style="'+tokenStyle()+'" data-bs-kind="split">'+button+'<button type="button" class="bs-menu-trigger" aria-label="Export options" aria-expanded="false" '+(disabled?'disabled':'')+'>▾</button><div class="bs-menu" hidden><button type="button">PDF</button><button type="button">CSV</button></div></div>';return button}
+function families(){const f=["All",...new Set(C.map(x=>x.family))];$("#families").innerHTML=f.map(x=>'<button type="button" data-family="'+x+'" aria-pressed="'+(x===family)+'">'+(x==="All"?"All designs":x)+'<span>'+C.filter(y=>x==="All"||x===y.family).length+'</span></button>').join("")}function render(){let q=$("#search").value.trim().toLowerCase(),list=C.filter(x=>(family==="All"||x.family===family)&&(!savedOnly||saved.has(x.id))&&[x.name,x.family,x.description,x.role,x.label].join(" ").toLowerCase().includes(q));$("#heading").textContent=family==="All"?"All designs":family;$("#count").textContent=list.length+" of "+C.length+" distinct designs";$("#empty").hidden=!!list.length;let pages=Math.max(1,Math.ceil(list.length/pageSize));page=Math.max(0,Math.min(page,pages-1));$("#pagination").hidden=list.length<=pageSize;$("#page-label").textContent="Page "+(page+1)+" of "+pages;$("#prev-page").disabled=page===0;$("#next-page").disabled=page>=pages-1;cards.innerHTML=list.slice(page*pageSize,(page+1)*pageSize).map(x=>'<article class="card"><div class="stage" data-surface="'+$("#surface").value+'">'+markup(x)+'</div><div class="card-meta"><div class="meta-top"><h3>'+escape(x.name)+'</h3><button class="star" type="button" aria-label="Save '+escape(x.name)+'" aria-pressed="'+saved.has(x.id)+'" data-save="'+x.id+'">'+(saved.has(x.id)?"★":"☆")+'</button></div><p>'+escape(x.description)+'</p><div class="card-bottom"><span>'+escape(x.family)+' · '+escape(x.role)+'</span><button type="button" data-inspect="'+x.id+'">Customize ↗</button></div></div></article>').join("");studioActivate(cards)}function refresh(){if(!selected)return;let label=$("#label").value.trim()||selected.label,motion=$("#motion").value,state=$("#state").value;$("#detail-preview").dataset.surface=$("#surface").value;$("#detail-preview").innerHTML=markup(selected,label,motion,state);studioActivate($("#detail-preview"));$("#code").textContent=markup(selected,label,motion,state)}function open(id){selected=C.find(x=>x.id===id);$("#detail-name").textContent=selected.name;$("#detail-desc").textContent=selected.description;$("#label").value=selected.label;$("#motion").value="none";$("#state").value="idle";refresh();dialog.showModal()}let toastTimer;function toast(msg){const t=$("#toast");if(dialog.open)dialog.append(t);else document.body.append(t);t.textContent=msg;t.dataset.visible="true";clearTimeout(toastTimer);toastTimer=setTimeout(()=>delete t.dataset.visible,1800)}async function copy(value){try{if(navigator.clipboard&&isSecureContext)await navigator.clipboard.writeText(value);else{const t=document.createElement("textarea");t.value=value;(dialog.open?dialog:document.body).append(t);t.select();let ok=document.execCommand("copy");t.remove();if(!ok)throw Error("clipboard")}toast("Copied to clipboard")}catch{toast("Copy unavailable; select the code manually");$("#code").textContent=value}}$("#families").addEventListener("click",e=>{let b=e.target.closest("[data-family]");if(b){family=b.dataset.family;page=0;families();render();$("#families").querySelector('[data-family="'+family+'"]').focus()}});["search","surface","palette","size"].forEach(id=>$("#"+id).addEventListener(id==="search"?"input":"change",()=>{page=0;render();refresh()}));$("#favorites").addEventListener("click",e=>{savedOnly=!savedOnly;page=0;e.currentTarget.setAttribute("aria-pressed",String(savedOnly));render()});cards.addEventListener("click",e=>{let b=e.target.closest("[data-inspect],[data-save]");if(!b)return;if(b.dataset.inspect)open(b.dataset.inspect);else{let id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem("studio.saved",JSON.stringify([...saved]))}catch{}render();cards.querySelector('[data-save="'+id+'"]')?.focus()}});["label","motion","state"].forEach(id=>$("#"+id).addEventListener(id==="label"?"input":"change",refresh));dialog.addEventListener("click",e=>{const b=e.target.closest("[data-copy]");if(!b||!selected)return;let m=markup(selected,$("#label").value.trim()||selected.label,$("#motion").value,$("#state").value),c=STUDIO_BASE+"\n.bs-button.bs-"+selected.id+"{"+selected.css+"}",r=["toggle","toggle-lead","split","progress"].includes(selected.kind)?STUDIO_RUNTIME:"";const out={html:m,css:c,js:r,all:'<!doctype html>\n<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Button preview</title><style>'+c+'</style><body>'+m+(r?'<script>'+r+'<\/script>':'')+'</body></html>'}[b.dataset.copy];$("#code").textContent=out||"No JavaScript required.";if(out)copy(out)});dialog.addEventListener("close",()=>{document.body.append($("#toast"));cards.querySelector('[data-inspect="'+selected?.id+'"]')?.focus()});$("#prev-page").addEventListener("click",()=>{page--;render()});$("#next-page").addEventListener("click",()=>{page++;render()});families();render()})();
+
 </script>
 </body>
 </html>
