@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en" data-motion="on">
+<html lang="en" data-theme-mode="light">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="description" content="A responsive library of 52 production-ready button styles with accessible states and optional motion.">
+    <meta name="description" content="A responsive library of 110 production-ready button styles with website theme presets, semantic color tokens, and per-button motion controls.">
     <title>Button Library — Studio System</title>
     <link rel="stylesheet" href="./global-variables.css">
     <link rel="stylesheet" href="./buttons/button-library.css">
@@ -18,19 +18,55 @@
           <span class="showcase-mark" aria-hidden="true">S</span>
           <span>Studio System <span class="showcase-separator">/</span> Components</span>
         </div>
-        <p class="showcase-eyebrow">BUTTON LIBRARY <span class="showcase-count" id="style-count">52 styles</span></p>
+        <p class="showcase-eyebrow">BUTTON LIBRARY <span class="showcase-count" id="style-count">110 styles</span></p>
         <h1>Buttons, considered.</h1>
         <p class="showcase-intro">A curated set of interface actions, tuned for clarity, character, and real product work.</p>
       </header>
 
       <section class="showcase-toolbar" aria-label="Showcase controls">
         <div class="showcase-toolbar-top">
-          <div class="showcase-motion">
-            <button class="showcase-switch" id="motion-toggle" type="button" role="switch" aria-checked="true" aria-describedby="motion-note">
-              <span class="showcase-switch-track" aria-hidden="true"><span class="showcase-switch-thumb"></span></span>
-              <span class="showcase-switch-label">Motion <strong id="motion-state">On</strong></span>
-            </button>
-            <span class="showcase-control-note" id="motion-note" aria-live="polite"></span>
+          <div class="showcase-theme-controls">
+            <div class="showcase-theme-heading">
+              <span>Website theme</span>
+              <span>Site roles with editable hex codes</span>
+            </div>
+            <label class="showcase-preset-control">
+              <span>Palette</span>
+              <select id="theme-preset" aria-label="Choose a website color palette">
+                <option value="charcoal-sand">Charcoal &amp; Sand</option>
+                <option value="tangerine-grove">Tangerine Grove</option>
+                <option value="caramel-sky">Caramel Sky</option>
+                <option value="moss-iris">Moss &amp; Iris</option>
+                <option value="carrot-cobalt">Carrot &amp; Cobalt</option>
+                <option value="ice-royal">Ice &amp; Royal Blue</option>
+                <option value="custom">Custom theme</option>
+              </select>
+            </label>
+            <fieldset class="showcase-palette">
+              <legend class="showcase-sr-only">Edit semantic website colors</legend>
+              <label class="showcase-color-control">
+                <span>Primary</span>
+                <span class="showcase-color-inputs">
+                  <input id="primary-color" type="color" value="#27262e" aria-label="Primary color picker">
+                  <input id="primary-hex" class="showcase-hex-input" type="text" value="#27262E" maxlength="7" pattern="#?[0-9a-fA-F]{6}" spellcheck="false" autocomplete="off" aria-label="Primary color hex code" aria-describedby="theme-color-error">
+                </span>
+              </label>
+              <label class="showcase-color-control">
+                <span>Secondary</span>
+                <span class="showcase-color-inputs">
+                  <input id="secondary-color" type="color" value="#8ba5be" aria-label="Secondary color picker">
+                  <input id="secondary-hex" class="showcase-hex-input" type="text" value="#8BA5BE" maxlength="7" pattern="#?[0-9a-fA-F]{6}" spellcheck="false" autocomplete="off" aria-label="Secondary color hex code" aria-describedby="theme-color-error">
+                </span>
+              </label>
+              <label class="showcase-color-control">
+                <span>Accent</span>
+                <span class="showcase-color-inputs">
+                  <input id="accent-color" type="color" value="#e19c63" aria-label="Accent color picker">
+                  <input id="accent-hex" class="showcase-hex-input" type="text" value="#E19C63" maxlength="7" pattern="#?[0-9a-fA-F]{6}" spellcheck="false" autocomplete="off" aria-label="Accent color hex code" aria-describedby="theme-color-error">
+                </span>
+              </label>
+            </fieldset>
+            <span class="showcase-theme-error" id="theme-color-error" role="status" aria-live="polite"></span>
           </div>
           <div class="showcase-toolbar-actions">
             <label class="showcase-search">
@@ -39,13 +75,26 @@
               <input id="style-search" type="search" placeholder="Search styles" autocomplete="off">
               <kbd>/</kbd>
             </label>
-            <button class="showcase-surface-toggle" id="surface-toggle" type="button" aria-pressed="false">
+            <button class="showcase-surface-toggle" id="theme-mode-toggle" type="button" aria-label="Switch website theme to dark" aria-pressed="false">
               <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M10 2v16M10 3a7 7 0 1 0 0 14"></path></svg>
-              <span id="surface-label">Dark surface</span>
+              <span id="theme-mode-label">Dark site theme</span>
             </button>
           </div>
         </div>
         <nav class="showcase-filters" aria-label="Filter by button family" id="category-filters"></nav>
+      </section>
+
+      <section class="showcase-theme-preview" id="theme-preview" aria-label="Website button theme preview">
+        <div class="showcase-theme-preview-copy">
+          <span>Live site preview</span>
+          <p>Button roles follow these codes; surfaces and text adapt to light or dark.</p>
+        </div>
+        <div class="showcase-theme-samples">
+          <button class="btn-lib showcase-theme-sample" type="button" data-theme-sample data-motion="on" data-palette-role="primary" data-palette-treatment="solid" data-theme-mode="light">Primary action</button>
+          <button class="btn-lib showcase-theme-sample" type="button" data-theme-sample data-motion="on" data-palette-role="secondary" data-palette-treatment="solid" data-theme-mode="light">Secondary action</button>
+          <button class="btn-lib showcase-theme-sample" type="button" data-theme-sample data-motion="on" data-palette-role="accent" data-palette-treatment="solid" data-theme-mode="light">Accent action</button>
+          <button class="btn-lib showcase-theme-sample" type="button" data-theme-sample data-motion="on" data-palette-role="primary" data-palette-treatment="outline" data-theme-mode="light">Quiet action</button>
+        </div>
       </section>
 
       <section class="showcase-grid" id="button-grid" aria-label="Button style catalog"></section>
