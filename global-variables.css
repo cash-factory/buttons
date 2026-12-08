@@ -39,4 +39,14 @@
   --transition-fast: 180ms ease;
   --transition-standard: 240ms ease;
   --container-max-width: 1140px;
+  /* Button library defaults; override these for a project-wide theme. */
+  --studio-accent: #284f46;
+  --studio-on: #fff;
+  --studio-tint: #e2eee7;
+  --studio-deep: #214b36;
+  --studio-paper: #fff;
+  --studio-ink: #242b27;
+  --studio-line: #aab5ac;
+  --studio-radius: .5em;
+  --studio-button-size: 14px;
 }

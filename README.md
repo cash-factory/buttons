@@ -1,5 +1,13 @@
 # Studio System — Button library
 
-Open index.html or showcase.html in a browser. The primary catalog contains 48 deliberately differentiated visual designs across 6 families. Motion is independent of the style: choose none, lift, press, halo, sweep, icon shift or fade inside the inspector. Choose size, accent and preview surface, edit labels, inspect states, save favorites and copy HTML/CSS/JS or a standalone HTML document. The old 88-style collection remains in legacy-showcase.html and its existing CSS/classes remain available for compatibility. The reference gallery preserves 21 MIT Codrops samples, five MIT Uiverse examples and 1,231 source links; Atheros is link-only because its published terms prohibit component-library redistribution.
+Open `showcase.html` directly in a browser. No build step, package manager, or server is required.
 
-The primary styles are independent implementations of general UI patterns. studio-catalog.js supplies the catalog and export data, buttons/studio.css is the reusable stylesheet, studio-runtime.js handles selectable, split and progress demo actions, studio.js manages the showcase. Progress is a simulated demo, not a real installer. In an actual product, integrate the action with your own application state. No external framework or service is required. Browser and accessibility testing remains necessary before production use.
+- `buttons/button-library.css`: the 48 reusable button designs, shared foundation, states and optional motion.
+- `global-variables.css`: shared typography and theme tokens.
+- `showcase.html`: gallery, customization, filters, favorites, live preview and HTML/CSS/JS export. Showcase-only CSS and JavaScript are embedded to keep the project compact.
+
+Use the two stylesheets in your own project or copy a standalone design from the showcase. Split, toggle and simulated progress controls also require the optional JavaScript export. The progress demo is not a real installer.
+
+The older 88-style gallery and external reference samples are preserved in Git history at commit `ec1c0008ce43bf15e3192f1887a217f3508d899a`, not in the active file tree. Third-party sample licenses and attribution remain with those historical files. Current library styles are original implementations.
+
+When editing button styles, update the corresponding export snapshot in the showcase. 
