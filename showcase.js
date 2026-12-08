@@ -7,28 +7,28 @@
       styles: [
         ["01", "Crisp Primary"],
         ["02", "Soft Elevation"],
-        ["03", "Inner Highlight"],
+        ["03", "Graphite Studio"],
         ["04", "Quiet Gradient"],
-        ["05", "Spectrum Blend"],
-        ["06", "Frosted Glass"],
+        ["05", "Vermilion Action"],
+        ["06", "Smoked Glass"],
         ["07", "Obsidian Control"],
-        ["08", "Pill Action"],
-        ["09", "Monochrome"],
-        ["10", "Tinted Secondary"]
+        ["08", "Forest Capsule"],
+        ["09", "Paper Label"],
+        ["10", "Soft Sage"]
       ]
     },
     {
       name: "Outline & precision",
       styles: [
         ["11", "Hairline Frame"],
-        ["12", "Tinted Ghost"],
-        ["13", "Double Ring"],
+        ["12", "Ink Ghost"],
+        ["13", "Double Hairline"],
         ["14", "Border Trace"],
         ["15", "Corner Bracket"],
-        ["16", "Offset Architecture"],
-        ["17", "Split Border"],
-        ["18", "Inset Outline"],
-        ["19", "Precision Stroke"],
+        ["16", "Architectural Offset"],
+        ["17", "Split Keyline"],
+        ["18", "Carbon Outline"],
+        ["19", "Precision Capsule"],
         ["20", "Underline Ghost"]
       ]
     },
@@ -36,15 +36,15 @@
       name: "Tactile & depth",
       styles: [
         ["21", "Physical Press"],
-        ["22", "Refined Brutalist"],
-        ["23", "Soft Surface"],
-        ["24", "Stacked Card"],
+        ["22", "Acid Contrast"],
+        ["23", "Ceramic Control"],
+        ["24", "Floating Ink"],
         ["25", "Top-Lit Control"],
         ["26", "Keycap"],
-        ["27", "Inset Rubber"],
-        ["28", "Layered Slab"],
-        ["29", "Spring Surface"],
-        ["30", "Precision Plate"]
+        ["27", "Instrument Key"],
+        ["28", "Sandstone Slab"],
+        ["29", "Indigo Enamel"],
+        ["30", "Mechanical Plate"]
       ]
     },
     {
@@ -68,15 +68,61 @@
       name: "Editorial & modern",
       styles: [
         ["43", "Curtain Fill", "arrow", "See the platform"],
-        ["44", "Angled Accent", "arrow", "Explore features"],
+        ["44", "Signal Flag", "arrow", "Explore features"],
         ["45", "Ripple Action", "arrow", "Create project"],
-        ["46", "Neon Edge", "spark", "Launch console"],
-        ["47", "Utility Keyline", "arrow", "Learn more"],
+        ["46", "Night Console", "spark", "Launch console"],
+        ["47", "Utility Tab", "arrow", "Learn more"],
         ["48", "Dual-Layer Slide", "arrow", "Get started"],
-        ["49", "Night Signal", "arrow", "Continue securely"],
+        ["49", "Midnight Brass", "arrow", "Continue securely"],
         ["50", "Editorial Underline", "arrow", "Read the story"],
-        ["51", "Luxury Frame", "arrow", "Discover collection"],
-        ["52", "Warm Editorial", "arrow", "View the journal"]
+        ["51", "Gallery Frame", "arrow", "Discover collection"],
+        ["52", "Editorial Serif", "arrow", "View the journal"]
+      ]
+    },
+    {
+      name: "Signature & craft",
+      styles: [
+        ["53","Porcelain Pill","arrow","View collection"],
+        ["54","Ink & Ivory","arrowBox","Get started"],
+        ["55","Bordeaux Edition","arrow","Discover more"],
+        ["56","Arrow Exchange","arrowBox","Explore work"],
+        ["57","Focus Ring","plus","New workspace"],
+        ["58","Copper Line","arrow","View details"],
+        ["59","Underline Draw","arrow","Read the story"],
+        ["60","Mono Terminal","chevron","Open console"],
+        ["61","Kinetic Rail","arrow","Continue"],
+        ["62","Safety Action","trash","Remove item"],
+        ["63","Success Seal","check","Confirm"],
+        ["64","Offset Capsule","arrow","Start a project"]
+      ]
+    },
+    {
+      name: "Motion Lab",
+      styles: [
+        ["65","Aperture","arrow","Open project"],
+        ["66","Vault Key","arrowBox","Unlock access"],
+        ["67","Foldover","arrow","Explore services"],
+        ["68","Dial Tone","plus","Create workspace"],
+        ["69","Contour","arrow","Browse collection"],
+        ["70","Transit","arrow","Continue"],
+        ["71","Ribbon Cut","arrow","Discover the story"],
+        ["72","Rail Switch","arrowBox","View dashboard"],
+        ["73","Laser Edge","arrow","Launch studio"],
+        ["74","Paperfold","arrow","Read article"],
+        ["75","Crossfade","spark","Generate idea"],
+        ["76","Circuit Port","chevron","Connect device"],
+        ["77","Ink Well","arrow","Request a quote"],
+        ["78","Louver","arrow","View portfolio"],
+        ["79","Orbit Dock","arrowCircle","Explore"],
+        ["80","Layer Shift","arrow","Get started"],
+        ["81","Capsule Lens","arrow","Find out more"],
+        ["82","Precision Cut","arrow","Download report"],
+        ["83","Pulse Check","check","Verify details"],
+        ["84","Crimson Gate","trash","Delete record"],
+        ["85","Notch Label","chevron","Open settings"],
+        ["86","Twin Panel","arrowBox","Book a consultation"],
+        ["87","Frostline","spark","Try preview"],
+        ["88","Horizon","arrow","See what's next"]
       ]
     }
   ];
@@ -92,6 +138,8 @@
   );
 
   const iconMarkup = {
+    check: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8 3 3 6-6"></path></svg>',
+    trash: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 4.5h10M6 4.5V2.8h4v1.7M4.5 4.5l.6 8.5h5.8l.6-8.5M7 7v3.5M9 7v3.5"></path></svg>',
     arrow: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"></path></svg>',
     arrowBox: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"></path></svg>',
     arrowCircle: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8h8M8.5 5l3 3-3 3"></path></svg>',
@@ -121,7 +169,7 @@
   function buttonMarkup(style) {
     const icon = style.icon ? iconMarkup[style.icon] : "";
     const iconClass = style.icon === "arrowBox" || style.icon === "arrowCircle" ? "btn-icon-box" : "";
-    const iconPosition = ["32", "38", "40", "42"].includes(style.id) ? "before" : "after";
+    const iconPosition = ["32", "38", "40", "42", "62", "63"].includes(style.id) ? "before" : "after";
     const iconElement = icon
       ? `<span class="btn-icon ${iconClass}" aria-hidden="true">${icon}</span>`
       : "";
@@ -152,6 +200,7 @@
           <div class="showcase-card-actions">
             <button class="showcase-card-action" type="button" data-copy="html" data-style-id="${style.id}">${actionIcon("html")}<span>Copy HTML</span></button>
             <button class="showcase-card-action" type="button" data-copy="css" data-style-id="${style.id}">${actionIcon("css")}<span>Copy CSS</span></button>
+            ${["33","41","45"].includes(style.id) ? `<button class="showcase-card-action" type="button" data-copy="js" data-style-id="${style.id}">${actionIcon("html")}<span>Copy JS</span></button>` : ""}
           </div>
         </div>
       </article>`;
@@ -310,6 +359,8 @@
     }, 1800);
   }
 
+  const standaloneMotion = "(() => {\n  const reduced=matchMedia(\"(prefers-reduced-motion: reduce)\");\n  const enabled=()=>!reduced.matches && document.documentElement.dataset.motion!==\"off\";\n  function init(){\n    document.querySelectorAll(\".btn-lib.btn-style-STYLE\").forEach(button=>{\n      if(button.dataset.buttonMotionReady)return;\n      button.dataset.buttonMotionReady=\"true\";\n      const clear=()=>{for(const n of [\"--mag-x\",\"--mag-y\",\"--glow-x\",\"--glow-y\"])button.style.removeProperty(n);};\n      button.addEventListener(\"pointermove\",e=>{\n        if(!enabled()||button.disabled||button.classList.contains(\"btn-style-45\"))return;\n        const r=button.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;\n        if(button.classList.contains(\"btn-style-33\")){button.style.setProperty(\"--mag-x\",((x-.5)*7)+\"px\");button.style.setProperty(\"--mag-y\",((y-.5)*5)+\"px\");}\n        else{button.style.setProperty(\"--glow-x\",(x*100)+\"%\");button.style.setProperty(\"--glow-y\",(y*100)+\"%\");}\n      });\n      button.addEventListener(\"pointerleave\",clear);\n      button.addEventListener(\"pointerdown\",e=>{\n        if(!enabled()||button.disabled||!button.classList.contains(\"btn-style-45\"))return;\n        const r=button.getBoundingClientRect(),span=document.createElement(\"span\");span.className=\"btn-ripple\";span.setAttribute(\"aria-hidden\",\"true\");span.style.left=(e.clientX-r.left)+\"px\";span.style.top=(e.clientY-r.top)+\"px\";button.append(span);span.addEventListener(\"animationend\",()=>span.remove(),{once:true});setTimeout(()=>span.remove(),800);\n      });\n      reduced.addEventListener(\"change\",clear);\n    });\n  }\n  if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",init,{once:true});else init();\n})();";
+
   async function handleCopy(event) {
     const action = event.target.closest("[data-copy]");
     if (!action) return;
@@ -318,9 +369,9 @@
     if (!style) return;
 
     try {
-      const content = action.dataset.copy === "html" ? buttonMarkup(style) : collectButtonRules(style.id);
+      const content = action.dataset.copy === "html" ? buttonMarkup(style) : action.dataset.copy === "js" ? standaloneMotion.replace("STYLE", style.id) : collectButtonRules(style.id);
       await copyText(content);
-      showToast(`${action.dataset.copy === "html" ? "HTML" : "CSS"} copied for ${style.name}`);
+      showToast(`${action.dataset.copy.toUpperCase()} copied for ${style.name}`);
     } catch (error) {
       console.error("Unable to copy button code:", error);
       showToast("Copy failed. Check browser clipboard permissions.");
@@ -372,6 +423,7 @@
     activeFamily = filter.dataset.familyFilter;
     renderFilters();
     renderStyles();
+    Array.from(filterList.querySelectorAll("[data-family-filter]")).find(el => el.dataset.familyFilter === activeFamily)?.focus();
   });
 
   search.addEventListener("input", renderStyles);
