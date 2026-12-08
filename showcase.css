@@ -443,3 +443,8 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Neutral preview stages */
+.showcase-preview { background:#f2f1ed; }
+.showcase-preview[data-surface="dark"] { background:#222522; }
+.showcase-card-actions { flex-wrap:wrap; }
