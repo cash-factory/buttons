@@ -35,3 +35,8 @@ layout rules are prefixed with `.showcase-` so the assets can be composed elsewh
 ## Motion Lab
 
 24 independent CSS-only treatments (65–88), including aperture reveals, folding surfaces, kinetic rails, icon rotation, editorial controls and precision edges. These are original implementations of general interaction mechanisms rather than copied proprietary designs.
+
+
+## Reference gallery
+
+Open [references/index.html](references/index.html) for 21 imported Codrops examples, five selected Uiverse previews and a searchable index of 1231 Uiverse source files. Attribution and license notices are included. Atheros restricted source was not imported. See [research notes](references/SOURCES.md).
