@@ -95,6 +95,35 @@
         ["63","Success Seal","check","Confirm"],
         ["64","Offset Capsule","arrow","Start a project"]
       ]
+    },
+    {
+      name: "Motion Lab",
+      styles: [
+        ["65","Aperture","arrow","Open project"],
+        ["66","Vault Key","arrowBox","Unlock access"],
+        ["67","Foldover","arrow","Explore services"],
+        ["68","Dial Tone","plus","Create workspace"],
+        ["69","Contour","arrow","Browse collection"],
+        ["70","Transit","arrow","Continue"],
+        ["71","Ribbon Cut","arrow","Discover the story"],
+        ["72","Rail Switch","arrowBox","View dashboard"],
+        ["73","Laser Edge","arrow","Launch studio"],
+        ["74","Paperfold","arrow","Read article"],
+        ["75","Crossfade","spark","Generate idea"],
+        ["76","Circuit Port","chevron","Connect device"],
+        ["77","Ink Well","arrow","Request a quote"],
+        ["78","Louver","arrow","View portfolio"],
+        ["79","Orbit Dock","arrowCircle","Explore"],
+        ["80","Layer Shift","arrow","Get started"],
+        ["81","Capsule Lens","arrow","Find out more"],
+        ["82","Precision Cut","arrow","Download report"],
+        ["83","Pulse Check","check","Verify details"],
+        ["84","Crimson Gate","trash","Delete record"],
+        ["85","Notch Label","chevron","Open settings"],
+        ["86","Twin Panel","arrowBox","Book a consultation"],
+        ["87","Frostline","spark","Try preview"],
+        ["88","Horizon","arrow","See what's next"]
+      ]
     }
   ];
 
